@@ -1,0 +1,57 @@
+name: Android APK
+on:
+  push:
+    branches: [android]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: android-apk
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+      - name: Signing key (only if the ATLAS_KEY secret exists)
+        env:
+          ATLAS_KEY: ${{ secrets.ATLAS_KEY }}
+        run: |
+          if [ -n "$ATLAS_KEY" ]; then
+            openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in android/keystore/atlas-kassa.p12.enc -out "$RUNNER_TEMP/atlas.p12" -pass env:ATLAS_KEY
+            {
+              echo "ATLAS_KEYSTORE_FILE=$RUNNER_TEMP/atlas.p12"
+              echo "ATLAS_KEYSTORE_PASS=$ATLAS_KEY"
+              echo "ATLAS_KEY_PASS=$ATLAS_KEY"
+              echo "ATLAS_KEY_ALIAS=atlas"
+            } >> "$GITHUB_ENV"
+          fi
+      - name: Build
+        working-directory: android
+        run: gradle --no-daemon --stacktrace assembleRelease
+      - name: Collect APK
+        run: |
+          f=$(ls android/app/build/outputs/apk/release/*.apk | head -1)
+          cp "$f" atlas-kassa.apk
+          ls -la atlas-kassa.apk
+          if [ -n "$ATLAS_KEYSTORE_FILE" ]; then echo "SIGNED=1" >> "$GITHUB_ENV"; else echo "SIGNED=0" >> "$GITHUB_ENV"; fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: atlas-kassa-apk
+          path: atlas-kassa.apk
+          retention-days: 30
+      - name: Publish release (signed builds only)
+        if: env.SIGNED == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view android-latest >/dev/null 2>&1 || gh release create android-latest --title "Atlas — Android" --notes "Atlas POS for Android" --target "${{ github.sha }}"
+          gh release upload android-latest atlas-kassa.apk --clobber
