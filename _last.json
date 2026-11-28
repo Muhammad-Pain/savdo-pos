@@ -1,6 +1,118 @@
 [
  {
-  "name": "test-pizza-base",
+  "name": "pz-base",
+  "ok": true,
+  "size": [
+   2048,
+   2048
+  ]
+ },
+ {
+  "name": "pz-cheese",
+  "ok": true,
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "name": "p-shawarma",
+  "ok": true,
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "name": "pz-pepperoni",
+  "ok": true,
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "name": "pz-sausage",
+  "ok": true,
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "name": "pz-mushroom",
+  "ok": true,
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "name": "pz-olive",
+  "ok": true,
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "name": "pz-pepper",
+  "ok": true,
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "name": "pz-tomato",
+  "ok": true,
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "name": "pz-meat",
+  "ok": true,
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "name": "p-pizza-pepperoni",
+  "ok": true,
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "name": "sh-lavash",
+  "ok": true,
+  "size": [
+   2048,
+   2048
+  ]
+ },
+ {
+  "name": "sh-meat",
+  "ok": true,
+  "size": [
+   2048,
+   2048
+  ]
+ },
+ {
+  "name": "hd-bun",
+  "ok": true,
+  "size": [
+   2752,
+   1536
+  ]
+ },
+ {
+  "name": "p-fries",
   "ok": true,
   "size": [
    2048,
