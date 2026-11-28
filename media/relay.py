@@ -7,8 +7,14 @@ log = []
 for j in jobs:
     name = j['name']
     try:
-        r = requests.get(j['url'], timeout=120, headers={'User-Agent': 'Mozilla/5.0'})
-        r.raise_for_status()
+        r = None
+        for u in j.get('urls') or [j['url']]:
+            try:
+                r = requests.get(u, timeout=120, headers={'User-Agent': 'Mozilla/5.0'})
+                r.raise_for_status(); break
+            except Exception as e:
+                last = e; r = None
+        if r is None: raise last
         im = Image.open(io.BytesIO(r.content)).convert('RGB')
         im.save(f'{out}/{name}.jpg', quality=92)
         if j.get('cut'):

@@ -1,77 +1,47 @@
 [
  {
-  "name": "pz-base",
-  "url": "https://cdn.gamma.app/2y074luwqf7ooal/design-anything/1IFZ3oOD8gBtcuYzbGPQU/WYcCZL-GXe3q6y4EPH8rn.jpg",
+  "name": "cv-hotdog",
+  "urls": [
+   "https://media.canva.com/v2/image-resize/format:PNG/height:1024/quality:100/uri:ifs%3A%2F%2FM%2Ff9a1d0ea-3125-4d5f-b6d3-a8deb6caf901/watermark:F/width:1024?csig=AAAAAAAAAAAAAAAAAAAAAF6wYQVOXyfKaAeJpQISWRhhsfc6X9miaK7QFY6num_V&exp=1795912730&osig=AAAAAAAAAAAAAAAAAAAAAFBt8-LkTItPVWMXJL36k_fiKv321HNUL2vCvhtKWMUL&signer=media-rpc&token=AAIAAU0AJGY5YTFkMGVhLTMxMjUtNGQ1Zi1iNmQzLWE4ZGViNmNhZjkwMQAAAAABoiS9hZCiBMyzhx9GePQqhcV6bp-GKTqKqQnW3RrLfsFaC29-SA&x-canva-quality=thumbnail",
+   "https://media.canva.com/v2/image-resize/format:PNG/quality:100/uri:ifs%3A%2F%2FM%2Ff9a1d0ea-3125-4d5f-b6d3-a8deb6caf901/watermark:F?csig=AAAAAAAAAAAAAAAAAAAAAF6wYQVOXyfKaAeJpQISWRhhsfc6X9miaK7QFY6num_V&exp=1795912730&osig=AAAAAAAAAAAAAAAAAAAAAFBt8-LkTItPVWMXJL36k_fiKv321HNUL2vCvhtKWMUL&signer=media-rpc&token=AAIAAU0AJGY5YTFkMGVhLTMxMjUtNGQ1Zi1iNmQzLWE4ZGViNmNhZjkwMQAAAAABoiS9hZCiBMyzhx9GePQqhcV6bp-GKTqKqQnW3RrLfsFaC29-SA&x-canva-quality=thumbnail",
+   "https://media.canva.com/v2/image-resize/format:PNG/height:200/quality:100/uri:ifs%3A%2F%2FM%2Ff9a1d0ea-3125-4d5f-b6d3-a8deb6caf901/watermark:F/width:200?csig=AAAAAAAAAAAAAAAAAAAAAF6wYQVOXyfKaAeJpQISWRhhsfc6X9miaK7QFY6num_V&exp=1795912730&osig=AAAAAAAAAAAAAAAAAAAAAFBt8-LkTItPVWMXJL36k_fiKv321HNUL2vCvhtKWMUL&signer=media-rpc&token=AAIAAU0AJGY5YTFkMGVhLTMxMjUtNGQ1Zi1iNmQzLWE4ZGViNmNhZjkwMQAAAAABoiS9hZCiBMyzhx9GePQqhcV6bp-GKTqKqQnW3RrLfsFaC29-SA&x-canva-quality=thumbnail"
+  ],
   "cut": true
  },
  {
-  "name": "pz-cheese",
-  "url": "https://www.figma.com/api/mcp/asset/19e3499d-3fec-4ed6-98a7-5e86e8cd0d31.jpg",
+  "name": "cv-hotdog-fries",
+  "urls": [
+   "https://media.canva.com/v2/image-resize/format:PNG/height:1024/quality:100/uri:ifs%3A%2F%2FM%2F3b953e88-e22a-4dd2-84c4-6a9f85d78e42/watermark:F/width:1024?csig=AAAAAAAAAAAAAAAAAAAAAJ1T5y9H-ZSlbhqHpDVotd2ZKrkcNfAMbQqS5REH4Lx1&exp=1795911178&osig=AAAAAAAAAAAAAAAAAAAAAEs-7EXoUUkOE0cAAoU1zoJO_8XlJIarWp6wMFQamAGm&signer=media-rpc&token=AAIAAU0AJDNiOTUzZTg4LWUyMmEtNGRkMi04NGM0LTZhOWY4NWQ3OGU0MgAAAAABoiSl1xB9v3T0USaOTcXo55vE2kvdD3YzdD_e43aCivMLlRbMqg&x-canva-quality=thumbnail",
+   "https://media.canva.com/v2/image-resize/format:PNG/quality:100/uri:ifs%3A%2F%2FM%2F3b953e88-e22a-4dd2-84c4-6a9f85d78e42/watermark:F?csig=AAAAAAAAAAAAAAAAAAAAAJ1T5y9H-ZSlbhqHpDVotd2ZKrkcNfAMbQqS5REH4Lx1&exp=1795911178&osig=AAAAAAAAAAAAAAAAAAAAAEs-7EXoUUkOE0cAAoU1zoJO_8XlJIarWp6wMFQamAGm&signer=media-rpc&token=AAIAAU0AJDNiOTUzZTg4LWUyMmEtNGRkMi04NGM0LTZhOWY4NWQ3OGU0MgAAAAABoiSl1xB9v3T0USaOTcXo55vE2kvdD3YzdD_e43aCivMLlRbMqg&x-canva-quality=thumbnail",
+   "https://media.canva.com/v2/image-resize/format:PNG/height:200/quality:100/uri:ifs%3A%2F%2FM%2F3b953e88-e22a-4dd2-84c4-6a9f85d78e42/watermark:F/width:200?csig=AAAAAAAAAAAAAAAAAAAAAJ1T5y9H-ZSlbhqHpDVotd2ZKrkcNfAMbQqS5REH4Lx1&exp=1795911178&osig=AAAAAAAAAAAAAAAAAAAAAEs-7EXoUUkOE0cAAoU1zoJO_8XlJIarWp6wMFQamAGm&signer=media-rpc&token=AAIAAU0AJDNiOTUzZTg4LWUyMmEtNGRkMi04NGM0LTZhOWY4NWQ3OGU0MgAAAAABoiSl1xB9v3T0USaOTcXo55vE2kvdD3YzdD_e43aCivMLlRbMqg&x-canva-quality=thumbnail"
+  ],
   "cut": true
  },
  {
-  "name": "p-shawarma",
-  "url": "https://www.figma.com/api/mcp/asset/1690ebaa-e8b0-4046-9258-f3b470d01be7.png",
+  "name": "cv-pizza-assorti",
+  "urls": [
+   "https://media.canva.com/v2/image-resize/format:PNG/height:1024/quality:100/uri:ifs%3A%2F%2FM%2Fa410f042-47ef-4d92-b12f-6e69bd103f05/watermark:F/width:1024?csig=AAAAAAAAAAAAAAAAAAAAALaDYjnpxAZ5UrDpX4yswFUaC1zDJr3mxI521YegBd1J&exp=1795913696&osig=AAAAAAAAAAAAAAAAAAAAAJr7MJUpsmaArFU9q47jqU7als8hC6SUaktPMJKLyx_Y&signer=media-rpc&token=AAIAAU0AJGE0MTBmMDQyLTQ3ZWYtNGQ5Mi1iMTJmLTZlNjliZDEwM2YwNQAAAAABoiTMQwATru-XWwt3GWMYJOdUVdahfNGwX66AH2JuI-ZA6ItdSg&x-canva-quality=thumbnail",
+   "https://media.canva.com/v2/image-resize/format:PNG/quality:100/uri:ifs%3A%2F%2FM%2Fa410f042-47ef-4d92-b12f-6e69bd103f05/watermark:F?csig=AAAAAAAAAAAAAAAAAAAAALaDYjnpxAZ5UrDpX4yswFUaC1zDJr3mxI521YegBd1J&exp=1795913696&osig=AAAAAAAAAAAAAAAAAAAAAJr7MJUpsmaArFU9q47jqU7als8hC6SUaktPMJKLyx_Y&signer=media-rpc&token=AAIAAU0AJGE0MTBmMDQyLTQ3ZWYtNGQ5Mi1iMTJmLTZlNjliZDEwM2YwNQAAAAABoiTMQwATru-XWwt3GWMYJOdUVdahfNGwX66AH2JuI-ZA6ItdSg&x-canva-quality=thumbnail",
+   "https://media.canva.com/v2/image-resize/format:PNG/height:200/quality:100/uri:ifs%3A%2F%2FM%2Fa410f042-47ef-4d92-b12f-6e69bd103f05/watermark:F/width:200?csig=AAAAAAAAAAAAAAAAAAAAALaDYjnpxAZ5UrDpX4yswFUaC1zDJr3mxI521YegBd1J&exp=1795913696&osig=AAAAAAAAAAAAAAAAAAAAAJr7MJUpsmaArFU9q47jqU7als8hC6SUaktPMJKLyx_Y&signer=media-rpc&token=AAIAAU0AJGE0MTBmMDQyLTQ3ZWYtNGQ5Mi1iMTJmLTZlNjliZDEwM2YwNQAAAAABoiTMQwATru-XWwt3GWMYJOdUVdahfNGwX66AH2JuI-ZA6ItdSg&x-canva-quality=thumbnail"
+  ],
   "cut": true
  },
  {
-  "name": "pz-pepperoni",
-  "url": "https://www.figma.com/api/mcp/asset/6a424655-8645-459d-a7cb-e8473f627d37.png",
+  "name": "cv-pizza-sausage",
+  "urls": [
+   "https://media.canva.com/v2/image-resize/format:PNG/height:1024/quality:100/uri:ifs%3A%2F%2FM%2F3d5fb4b5-cb91-4085-95b1-d06d32c57fa8/watermark:F/width:1024?csig=AAAAAAAAAAAAAAAAAAAAAL5dy8J7Yhb45jd_skbS5LgZaJsPCeojPjMv9wljEZWK&exp=1795913726&osig=AAAAAAAAAAAAAAAAAAAAALnmISpOA3bPDJx3voQW14m5GqaPDvS6X6RxLf2bBPMe&signer=media-rpc&token=AAIAAU0AJDNkNWZiNGI1LWNiOTEtNDA4NS05NWIxLWQwNmQzMmM1N2ZhOAAAAAABoiTMuDBaGijakN2vXCbRf59RA0CtvoAOyNTaLQlGtSzraLGnRw&x-canva-quality=thumbnail",
+   "https://media.canva.com/v2/image-resize/format:PNG/quality:100/uri:ifs%3A%2F%2FM%2F3d5fb4b5-cb91-4085-95b1-d06d32c57fa8/watermark:F?csig=AAAAAAAAAAAAAAAAAAAAAL5dy8J7Yhb45jd_skbS5LgZaJsPCeojPjMv9wljEZWK&exp=1795913726&osig=AAAAAAAAAAAAAAAAAAAAALnmISpOA3bPDJx3voQW14m5GqaPDvS6X6RxLf2bBPMe&signer=media-rpc&token=AAIAAU0AJDNkNWZiNGI1LWNiOTEtNDA4NS05NWIxLWQwNmQzMmM1N2ZhOAAAAAABoiTMuDBaGijakN2vXCbRf59RA0CtvoAOyNTaLQlGtSzraLGnRw&x-canva-quality=thumbnail",
+   "https://media.canva.com/v2/image-resize/format:PNG/height:200/quality:100/uri:ifs%3A%2F%2FM%2F3d5fb4b5-cb91-4085-95b1-d06d32c57fa8/watermark:F/width:200?csig=AAAAAAAAAAAAAAAAAAAAAL5dy8J7Yhb45jd_skbS5LgZaJsPCeojPjMv9wljEZWK&exp=1795913726&osig=AAAAAAAAAAAAAAAAAAAAALnmISpOA3bPDJx3voQW14m5GqaPDvS6X6RxLf2bBPMe&signer=media-rpc&token=AAIAAU0AJDNkNWZiNGI1LWNiOTEtNDA4NS05NWIxLWQwNmQzMmM1N2ZhOAAAAAABoiTMuDBaGijakN2vXCbRf59RA0CtvoAOyNTaLQlGtSzraLGnRw&x-canva-quality=thumbnail"
+  ],
   "cut": true
  },
  {
-  "name": "pz-sausage",
-  "url": "https://www.figma.com/api/mcp/asset/c9c181b3-d974-4717-887c-a17ca0c4652b.png",
-  "cut": true
- },
- {
-  "name": "pz-mushroom",
-  "url": "https://www.figma.com/api/mcp/asset/c32baba8-7e1c-4acc-9864-482e4726796b.png",
-  "cut": true
- },
- {
-  "name": "pz-olive",
-  "url": "https://www.figma.com/api/mcp/asset/0ad360cf-9b0c-4d1a-af87-a2154b0b08e9.png",
-  "cut": true
- },
- {
-  "name": "pz-pepper",
-  "url": "https://www.figma.com/api/mcp/asset/f25dfbd8-9210-4185-8b0f-1743c7af6ddb.png",
-  "cut": true
- },
- {
-  "name": "pz-tomato",
-  "url": "https://www.figma.com/api/mcp/asset/622da72c-c181-40c2-835f-30782b34e303.png",
-  "cut": true
- },
- {
-  "name": "pz-meat",
-  "url": "https://www.figma.com/api/mcp/asset/df3b2c6d-5c19-4163-9260-c889bc683633.png",
-  "cut": true
- },
- {
-  "name": "p-pizza-pepperoni",
-  "url": "https://www.figma.com/api/mcp/asset/49719492-fbe4-42de-8808-2b31e6813f31.png",
-  "cut": true
- },
- {
-  "name": "sh-lavash",
-  "url": "https://cdn.gamma.app/2y074luwqf7ooal/design-anything/TyQY8unln3myZN3lvcoDH/C8PZjIGZwB3r93P8qj_DA.jpg",
-  "cut": true
- },
- {
-  "name": "sh-meat",
-  "url": "https://cdn.gamma.app/2y074luwqf7ooal/design-anything/a4QRht8fKik3zZJ9V48P7/QFigScajpr5ztCGFKJPo0.jpg",
-  "cut": true
- },
- {
-  "name": "hd-bun",
-  "url": "https://cdn.gamma.app/2y074luwqf7ooal/design-anything/hs0qIS6j6saggzgvaO5r9/zsjaWp6XRUXCgJntQsWyk.jpg",
-  "cut": true
- },
- {
-  "name": "p-fries",
-  "url": "https://cdn.gamma.app/2y074luwqf7ooal/design-anything/9lxy9bEzbIcHP3iiGSY1g/mbigXIRoK1M_h4a2yrRtv.jpg",
+  "name": "cv-shawarma-bread",
+  "urls": [
+   "https://media.canva.com/v2/image-resize/format:PNG/height:1024/quality:100/uri:ifs%3A%2F%2FM%2F9e447d8e-4f77-4772-a214-a9634ed90870/watermark:F/width:1024?csig=AAAAAAAAAAAAAAAAAAAAAOMpBPiogWoBL1h41LJC7Lv2WFt2YGJMGRuYa3kXybnx&exp=1795913667&osig=AAAAAAAAAAAAAAAAAAAAAFG5QmDkk8Cexb8BHvq24nR1CQsJoPnbOEYmLjG7d7tA&signer=media-rpc&token=AAIAAU0AJDllNDQ3ZDhlLTRmNzctNDc3Mi1hMjE0LWE5NjM0ZWQ5MDg3MAAAAAABoiTL0bjOnL6dPZkglh9c2D100khi8sQvwKQRYGRLDBQ8_nYrPA&x-canva-quality=thumbnail",
+   "https://media.canva.com/v2/image-resize/format:PNG/quality:100/uri:ifs%3A%2F%2FM%2F9e447d8e-4f77-4772-a214-a9634ed90870/watermark:F?csig=AAAAAAAAAAAAAAAAAAAAAOMpBPiogWoBL1h41LJC7Lv2WFt2YGJMGRuYa3kXybnx&exp=1795913667&osig=AAAAAAAAAAAAAAAAAAAAAFG5QmDkk8Cexb8BHvq24nR1CQsJoPnbOEYmLjG7d7tA&signer=media-rpc&token=AAIAAU0AJDllNDQ3ZDhlLTRmNzctNDc3Mi1hMjE0LWE5NjM0ZWQ5MDg3MAAAAAABoiTL0bjOnL6dPZkglh9c2D100khi8sQvwKQRYGRLDBQ8_nYrPA&x-canva-quality=thumbnail",
+   "https://media.canva.com/v2/image-resize/format:PNG/height:200/quality:100/uri:ifs%3A%2F%2FM%2F9e447d8e-4f77-4772-a214-a9634ed90870/watermark:F/width:200?csig=AAAAAAAAAAAAAAAAAAAAAOMpBPiogWoBL1h41LJC7Lv2WFt2YGJMGRuYa3kXybnx&exp=1795913667&osig=AAAAAAAAAAAAAAAAAAAAAFG5QmDkk8Cexb8BHvq24nR1CQsJoPnbOEYmLjG7d7tA&signer=media-rpc&token=AAIAAU0AJDllNDQ3ZDhlLTRmNzctNDc3Mi1hMjE0LWE5NjM0ZWQ5MDg3MAAAAAABoiTL0bjOnL6dPZkglh9c2D100khi8sQvwKQRYGRLDBQ8_nYrPA&x-canva-quality=thumbnail"
+  ],
   "cut": true
  }
 ]
