@@ -1,4 +1,4 @@
 # Atlas — site bundle
 
 Built site (brotli JSON) fetched by the Vercel build step.
-sha256: 191c24d88b44ffb11383705d271c1c0cf7297d8c06874dfa51f62fecb1a404a8
+sha256: 30613eb1746f6d9328c04ddde1f74b7c8059a2fb43500b8a8a7235c5378dc0e8
