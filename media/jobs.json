@@ -1,1 +1,77 @@
-[{"name": "test-pizza-base", "url": "https://cdn.gamma.app/2y074luwqf7ooal/design-anything/1IFZ3oOD8gBtcuYzbGPQU/WYcCZL-GXe3q6y4EPH8rn.jpg", "cut": true}]
+[
+ {
+  "name": "pz-base",
+  "url": "https://cdn.gamma.app/2y074luwqf7ooal/design-anything/1IFZ3oOD8gBtcuYzbGPQU/WYcCZL-GXe3q6y4EPH8rn.jpg",
+  "cut": true
+ },
+ {
+  "name": "pz-cheese",
+  "url": "https://www.figma.com/api/mcp/asset/19e3499d-3fec-4ed6-98a7-5e86e8cd0d31.jpg",
+  "cut": true
+ },
+ {
+  "name": "p-shawarma",
+  "url": "https://www.figma.com/api/mcp/asset/1690ebaa-e8b0-4046-9258-f3b470d01be7.png",
+  "cut": true
+ },
+ {
+  "name": "pz-pepperoni",
+  "url": "https://www.figma.com/api/mcp/asset/6a424655-8645-459d-a7cb-e8473f627d37.png",
+  "cut": true
+ },
+ {
+  "name": "pz-sausage",
+  "url": "https://www.figma.com/api/mcp/asset/c9c181b3-d974-4717-887c-a17ca0c4652b.png",
+  "cut": true
+ },
+ {
+  "name": "pz-mushroom",
+  "url": "https://www.figma.com/api/mcp/asset/c32baba8-7e1c-4acc-9864-482e4726796b.png",
+  "cut": true
+ },
+ {
+  "name": "pz-olive",
+  "url": "https://www.figma.com/api/mcp/asset/0ad360cf-9b0c-4d1a-af87-a2154b0b08e9.png",
+  "cut": true
+ },
+ {
+  "name": "pz-pepper",
+  "url": "https://www.figma.com/api/mcp/asset/f25dfbd8-9210-4185-8b0f-1743c7af6ddb.png",
+  "cut": true
+ },
+ {
+  "name": "pz-tomato",
+  "url": "https://www.figma.com/api/mcp/asset/622da72c-c181-40c2-835f-30782b34e303.png",
+  "cut": true
+ },
+ {
+  "name": "pz-meat",
+  "url": "https://www.figma.com/api/mcp/asset/df3b2c6d-5c19-4163-9260-c889bc683633.png",
+  "cut": true
+ },
+ {
+  "name": "p-pizza-pepperoni",
+  "url": "https://www.figma.com/api/mcp/asset/49719492-fbe4-42de-8808-2b31e6813f31.png",
+  "cut": true
+ },
+ {
+  "name": "sh-lavash",
+  "url": "https://cdn.gamma.app/2y074luwqf7ooal/design-anything/TyQY8unln3myZN3lvcoDH/C8PZjIGZwB3r93P8qj_DA.jpg",
+  "cut": true
+ },
+ {
+  "name": "sh-meat",
+  "url": "https://cdn.gamma.app/2y074luwqf7ooal/design-anything/a4QRht8fKik3zZJ9V48P7/QFigScajpr5ztCGFKJPo0.jpg",
+  "cut": true
+ },
+ {
+  "name": "hd-bun",
+  "url": "https://cdn.gamma.app/2y074luwqf7ooal/design-anything/hs0qIS6j6saggzgvaO5r9/zsjaWp6XRUXCgJntQsWyk.jpg",
+  "cut": true
+ },
+ {
+  "name": "p-fries",
+  "url": "https://cdn.gamma.app/2y074luwqf7ooal/design-anything/9lxy9bEzbIcHP3iiGSY1g/mbigXIRoK1M_h4a2yrRtv.jpg",
+  "cut": true
+ }
+]
