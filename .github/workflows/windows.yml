@@ -1,0 +1,48 @@
+name: Windows installer
+on:
+  push:
+    branches: [windows]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: windows-installer
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+      - name: Build launcher
+        shell: pwsh
+        run: |
+          dotnet build windows/AtlasKassa.csproj -c Release -o build --nologo
+          Get-ChildItem build
+      - name: Inno Setup
+        shell: pwsh
+        run: |
+          $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
+          if (-not (Test-Path $iscc)) { choco install innosetup -y --no-progress | Out-Null }
+          if (-not (Test-Path $iscc)) { $iscc = (Get-Command iscc -ErrorAction Stop).Source }
+          & $iscc "/DGH_RUN=${{ github.run_number }}" windows/atlas.iss
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          Get-ChildItem out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: atlas-setup
+          path: out/atlas-setup.exe
+          retention-days: 30
+      - name: Hand over installer (branch windows-build)
+        shell: bash
+        run: |
+          mkdir hand && cp out/atlas-setup.exe hand/ && cp build/AtlasKassa.exe hand/
+          cd hand
+          sha256sum atlas-setup.exe AtlasKassa.exe > SHA256SUMS
+          git init -q && git checkout -q -b windows-build
+          git config user.name "github-actions" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add . && git commit -q -m "Windows build ${{ github.run_number }} from ${{ github.sha }}"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" windows-build
