@@ -1,12 +1,72 @@
 [
  {
-  "name": "pk-icecream2-raw",
-  "url": "https://www.figma.com/api/mcp/asset/2b70663c-d21b-411f-9db1-440be21ebf39.png",
+  "name": "fs-veg1-raw",
+  "url": "https://www.figma.com/api/mcp/asset/22903849-4004-4a91-a032-319215b43a11.png",
   "cut": false
  },
  {
-  "name": "pk-icecream2",
-  "url": "https://www.figma.com/api/mcp/asset/2b70663c-d21b-411f-9db1-440be21ebf39.png",
+  "name": "fs-veg1",
+  "url": "https://www.figma.com/api/mcp/asset/22903849-4004-4a91-a032-319215b43a11.png",
   "cut": true
+ },
+ {
+  "name": "fs-veg2-raw",
+  "url": "https://www.figma.com/api/mcp/asset/cf6c0f8c-b925-4915-a95e-63a4e155c307.png",
+  "cut": false
+ },
+ {
+  "name": "fs-veg2",
+  "url": "https://www.figma.com/api/mcp/asset/cf6c0f8c-b925-4915-a95e-63a4e155c307.png",
+  "cut": true
+ },
+ {
+  "name": "fs-fruit1-raw",
+  "url": "https://www.figma.com/api/mcp/asset/a8b186c1-eb93-46bb-9eb6-ef0c50776167.png",
+  "cut": false
+ },
+ {
+  "name": "fs-fruit1",
+  "url": "https://www.figma.com/api/mcp/asset/a8b186c1-eb93-46bb-9eb6-ef0c50776167.png",
+  "cut": true
+ },
+ {
+  "name": "fs-fruit2-raw",
+  "url": "https://www.figma.com/api/mcp/asset/089e0eaa-debe-4c1e-8e32-1876e99e84d2.png",
+  "cut": false
+ },
+ {
+  "name": "fs-fruit2",
+  "url": "https://www.figma.com/api/mcp/asset/089e0eaa-debe-4c1e-8e32-1876e99e84d2.png",
+  "cut": true
+ },
+ {
+  "name": "fs-farm-raw",
+  "url": "https://www.figma.com/api/mcp/asset/71ff24e5-4529-4ada-ad5f-aee3af2d9395.png",
+  "cut": false
+ },
+ {
+  "name": "fs-farm",
+  "url": "https://www.figma.com/api/mcp/asset/71ff24e5-4529-4ada-ad5f-aee3af2d9395.png",
+  "cut": true
+ },
+ {
+  "name": "fs-meat-raw",
+  "url": "https://www.figma.com/api/mcp/asset/b86763f0-0d11-4040-95b4-ac766d9779d1.png",
+  "cut": false
+ },
+ {
+  "name": "fs-meat",
+  "url": "https://www.figma.com/api/mcp/asset/b86763f0-0d11-4040-95b4-ac766d9779d1.png",
+  "cut": true
+ },
+ {
+  "name": "bn-farmer-raw",
+  "url": "https://www.figma.com/api/mcp/asset/8b76f281-131b-4f34-bef0-f8d20966bbe9.png",
+  "cut": false
+ },
+ {
+  "name": "bn-meat-raw",
+  "url": "https://www.figma.com/api/mcp/asset/ab0ad09f-0df1-4e42-834f-94228fecbe12.png",
+  "cut": false
  }
 ]
