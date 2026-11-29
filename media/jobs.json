@@ -1,32 +1,22 @@
 [
  {
-  "name": "fs-veg3-raw",
-  "url": "https://www.figma.com/api/mcp/asset/bbf12e3e-bcf3-4a89-9f1c-447d671f320f.png",
+  "name": "fs-spice1-raw",
+  "url": "https://www.figma.com/api/mcp/asset/0b600f6c-cbbf-4880-819b-0efbdf92a024.png",
   "cut": false
  },
  {
-  "name": "fs-veg3",
-  "url": "https://www.figma.com/api/mcp/asset/bbf12e3e-bcf3-4a89-9f1c-447d671f320f.png",
+  "name": "fs-spice1",
+  "url": "https://www.figma.com/api/mcp/asset/0b600f6c-cbbf-4880-819b-0efbdf92a024.png",
   "cut": true
  },
  {
-  "name": "fs-fruit3-raw",
-  "url": "https://www.figma.com/api/mcp/asset/922affd5-4f73-49d6-ad61-e0ee0cf882aa.png",
+  "name": "fs-spice2-raw",
+  "url": "https://www.figma.com/api/mcp/asset/bedc7125-c4a8-48c5-bed1-8a979849475a.png",
   "cut": false
  },
  {
-  "name": "fs-fruit3",
-  "url": "https://www.figma.com/api/mcp/asset/922affd5-4f73-49d6-ad61-e0ee0cf882aa.png",
-  "cut": true
- },
- {
-  "name": "fs-misc-raw",
-  "url": "https://www.figma.com/api/mcp/asset/71508949-2994-4b22-8898-4e3e2d0a3949.png",
-  "cut": false
- },
- {
-  "name": "fs-misc",
-  "url": "https://www.figma.com/api/mcp/asset/71508949-2994-4b22-8898-4e3e2d0a3949.png",
+  "name": "fs-spice2",
+  "url": "https://www.figma.com/api/mcp/asset/bedc7125-c4a8-48c5-bed1-8a979849475a.png",
   "cut": true
  }
 ]

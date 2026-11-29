@@ -1,0 +1,50 @@
+[
+ {
+  "name": "fs-veg3-raw",
+  "ok": true,
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "name": "fs-veg3",
+  "ok": true,
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "name": "fs-fruit3-raw",
+  "ok": true,
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "name": "fs-fruit3",
+  "ok": true,
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "name": "fs-misc-raw",
+  "ok": true,
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "name": "fs-misc",
+  "ok": true,
+  "size": [
+   1024,
+   1024
+  ]
+ }
+]
