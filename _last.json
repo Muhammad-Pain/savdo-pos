@@ -1,6 +1,6 @@
 [
  {
-  "name": "fs-veg1-raw",
+  "name": "fs-veg3-raw",
   "ok": true,
   "size": [
    1024,
@@ -8,7 +8,7 @@
   ]
  },
  {
-  "name": "fs-veg1",
+  "name": "fs-veg3",
   "ok": true,
   "size": [
    1024,
@@ -16,7 +16,7 @@
   ]
  },
  {
-  "name": "fs-veg2-raw",
+  "name": "fs-fruit3-raw",
   "ok": true,
   "size": [
    1024,
@@ -24,7 +24,7 @@
   ]
  },
  {
-  "name": "fs-veg2",
+  "name": "fs-fruit3",
   "ok": true,
   "size": [
    1024,
@@ -32,7 +32,7 @@
   ]
  },
  {
-  "name": "fs-fruit1-raw",
+  "name": "fs-misc-raw",
   "ok": true,
   "size": [
    1024,
@@ -40,75 +40,11 @@
   ]
  },
  {
-  "name": "fs-fruit1",
+  "name": "fs-misc",
   "ok": true,
   "size": [
    1024,
    1024
-  ]
- },
- {
-  "name": "fs-fruit2-raw",
-  "ok": true,
-  "size": [
-   1024,
-   1024
-  ]
- },
- {
-  "name": "fs-fruit2",
-  "ok": true,
-  "size": [
-   1024,
-   1024
-  ]
- },
- {
-  "name": "fs-farm-raw",
-  "ok": true,
-  "size": [
-   1024,
-   1024
-  ]
- },
- {
-  "name": "fs-farm",
-  "ok": true,
-  "size": [
-   1024,
-   1024
-  ]
- },
- {
-  "name": "fs-meat-raw",
-  "ok": true,
-  "size": [
-   1024,
-   1024
-  ]
- },
- {
-  "name": "fs-meat",
-  "ok": true,
-  "size": [
-   1024,
-   1024
-  ]
- },
- {
-  "name": "bn-farmer-raw",
-  "ok": true,
-  "size": [
-   1536,
-   864
-  ]
- },
- {
-  "name": "bn-meat-raw",
-  "ok": true,
-  "size": [
-   1536,
-   864
   ]
  }
 ]
