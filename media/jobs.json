@@ -1,12 +1,212 @@
 [
  {
-  "name": "cvx-hotdog",
-  "url": "https://export-download.canva.com/yFipQ/DAHcPMyFipQ/-1/0/0001-8381722534401639050.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH4R7NKVBA%2F20261127%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261127T224203Z&X-Amz-Expires=83446&X-Amz-Signature=6f5972e80919433695748504af78cfb22c8e67f05aa79aeb01a6895d6b6cd921&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2028%20Nov%202026%2021%3A52%3A49%20GMT",
+  "name": "pk-fries-raw",
+  "url": "https://www.figma.com/api/mcp/asset/7d953cc3-59e5-4cd8-867e-de2f0e15e783.png",
+  "cut": false
+ },
+ {
+  "name": "pk-fries",
+  "url": "https://www.figma.com/api/mcp/asset/7d953cc3-59e5-4cd8-867e-de2f0e15e783.png",
   "cut": true
  },
  {
-  "name": "cvx-hotdog-fries",
-  "url": "https://export-download.canva.com/lbFQo/DAHcPNlbFQo/-1/0/0001-7090315338675861009.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261128%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261128T141943Z&X-Amz-Expires=26059&X-Amz-Signature=e34e9c989348554973b14b97a168c86e8c01ed2aeecdc14998a0b86a02424b93&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2028%20Nov%202026%2021%3A34%3A02%20GMT",
+  "name": "pk-coffee-raw",
+  "url": "https://www.figma.com/api/mcp/asset/f4ac172e-d61b-406c-9276-eb558ef5d721.png",
+  "cut": false
+ },
+ {
+  "name": "pk-coffee",
+  "url": "https://www.figma.com/api/mcp/asset/f4ac172e-d61b-406c-9276-eb558ef5d721.png",
+  "cut": true
+ },
+ {
+  "name": "pk-coffee-milk-raw",
+  "url": "https://www.figma.com/api/mcp/asset/5668c78e-e9b4-4fac-b4bc-736f721f88ed.png",
+  "cut": false
+ },
+ {
+  "name": "pk-coffee-milk",
+  "url": "https://www.figma.com/api/mcp/asset/5668c78e-e9b4-4fac-b4bc-736f721f88ed.png",
+  "cut": true
+ },
+ {
+  "name": "pk-cola-raw",
+  "url": "https://www.figma.com/api/mcp/asset/01afd6d8-c636-4208-a7d5-b1c5b7902d72.png",
+  "cut": false
+ },
+ {
+  "name": "pk-cola",
+  "url": "https://www.figma.com/api/mcp/asset/01afd6d8-c636-4208-a7d5-b1c5b7902d72.png",
+  "cut": true
+ },
+ {
+  "name": "pk-bag-raw",
+  "url": "https://www.figma.com/api/mcp/asset/416e0ed6-a4b5-444a-8c46-5def6a382a87.png",
+  "cut": false
+ },
+ {
+  "name": "pk-bag",
+  "url": "https://www.figma.com/api/mcp/asset/416e0ed6-a4b5-444a-8c46-5def6a382a87.png",
+  "cut": true
+ },
+ {
+  "name": "pk-pizza-box-raw",
+  "url": "https://www.figma.com/api/mcp/asset/9c9998bc-f361-433e-810e-c8c8b01d29d9.png",
+  "cut": false
+ },
+ {
+  "name": "pk-pizza-box",
+  "url": "https://www.figma.com/api/mcp/asset/9c9998bc-f361-433e-810e-c8c8b01d29d9.png",
+  "cut": true
+ },
+ {
+  "name": "pk-hotdog-fries-raw",
+  "url": "https://www.figma.com/api/mcp/asset/4fce24f7-7d70-4bef-8181-2187405b1325.png",
+  "cut": false
+ },
+ {
+  "name": "pk-hotdog-fries",
+  "url": "https://www.figma.com/api/mcp/asset/4fce24f7-7d70-4bef-8181-2187405b1325.png",
+  "cut": true
+ },
+ {
+  "name": "pk-pizza-assorti-raw",
+  "url": "https://www.figma.com/api/mcp/asset/3616b86d-6d18-4462-ab2c-4fdc16a66e26.png",
+  "cut": false
+ },
+ {
+  "name": "pk-pizza-assorti",
+  "url": "https://www.figma.com/api/mcp/asset/3616b86d-6d18-4462-ab2c-4fdc16a66e26.png",
+  "cut": true
+ },
+ {
+  "name": "pk-pizza-sausage-raw",
+  "url": "https://www.figma.com/api/mcp/asset/f4539db2-f929-4c4d-bf14-4e0ebfcf091d.png",
+  "cut": false
+ },
+ {
+  "name": "pk-pizza-sausage",
+  "url": "https://www.figma.com/api/mcp/asset/f4539db2-f929-4c4d-bf14-4e0ebfcf091d.png",
+  "cut": true
+ },
+ {
+  "name": "pk-shawarma-bread-raw",
+  "url": "https://www.figma.com/api/mcp/asset/8bae3da9-d0d4-4fb3-b371-0901e98e1722.png",
+  "cut": false
+ },
+ {
+  "name": "pk-shawarma-bread",
+  "url": "https://www.figma.com/api/mcp/asset/8bae3da9-d0d4-4fb3-b371-0901e98e1722.png",
+  "cut": true
+ },
+ {
+  "name": "pk-fries-sausage-raw",
+  "url": "https://www.figma.com/api/mcp/asset/fba5e413-1987-40b7-8ff7-7c24df485982.png",
+  "cut": false
+ },
+ {
+  "name": "pk-fries-sausage",
+  "url": "https://www.figma.com/api/mcp/asset/fba5e413-1987-40b7-8ff7-7c24df485982.png",
+  "cut": true
+ },
+ {
+  "name": "pk-nuggets-raw",
+  "url": "https://www.figma.com/api/mcp/asset/5ef36e78-3bb2-4eb5-a477-fd63cb6186a1.png",
+  "cut": false
+ },
+ {
+  "name": "pk-nuggets",
+  "url": "https://www.figma.com/api/mcp/asset/5ef36e78-3bb2-4eb5-a477-fd63cb6186a1.png",
+  "cut": true
+ },
+ {
+  "name": "pk-tea-raw",
+  "url": "https://www.figma.com/api/mcp/asset/8a42e97a-6b1f-4019-9f7a-a9cdad22984d.png",
+  "cut": false
+ },
+ {
+  "name": "pk-tea",
+  "url": "https://www.figma.com/api/mcp/asset/8a42e97a-6b1f-4019-9f7a-a9cdad22984d.png",
+  "cut": true
+ },
+ {
+  "name": "pk-icecream-raw",
+  "url": "https://www.figma.com/api/mcp/asset/6846b217-ee6b-4bc7-8d5b-630d3daf6b32.png",
+  "cut": false
+ },
+ {
+  "name": "pk-icecream",
+  "url": "https://www.figma.com/api/mcp/asset/6846b217-ee6b-4bc7-8d5b-630d3daf6b32.png",
+  "cut": true
+ },
+ {
+  "name": "pk-mojito-raw",
+  "url": "https://www.figma.com/api/mcp/asset/64d9e1e3-37ae-44b0-9e95-aa9cc5bb64a6.png",
+  "cut": false
+ },
+ {
+  "name": "pk-mojito",
+  "url": "https://www.figma.com/api/mcp/asset/64d9e1e3-37ae-44b0-9e95-aa9cc5bb64a6.png",
+  "cut": true
+ },
+ {
+  "name": "pk-juice-pomegranate-raw",
+  "url": "https://www.figma.com/api/mcp/asset/04c30c77-9e65-4f09-b1a2-34ca743b96ea.png",
+  "cut": false
+ },
+ {
+  "name": "pk-juice-pomegranate",
+  "url": "https://www.figma.com/api/mcp/asset/04c30c77-9e65-4f09-b1a2-34ca743b96ea.png",
+  "cut": true
+ },
+ {
+  "name": "pk-pirozhki-raw",
+  "url": "https://www.figma.com/api/mcp/asset/5c49b9ed-9a9d-4288-9017-14d266774854.png",
+  "cut": false
+ },
+ {
+  "name": "pk-pirozhki",
+  "url": "https://www.figma.com/api/mcp/asset/5c49b9ed-9a9d-4288-9017-14d266774854.png",
+  "cut": true
+ },
+ {
+  "name": "pk-water-raw",
+  "url": "https://www.figma.com/api/mcp/asset/dfe41eb7-3e81-4fe2-a533-a80d9258d3fa.png",
+  "cut": false
+ },
+ {
+  "name": "pk-water",
+  "url": "https://www.figma.com/api/mcp/asset/dfe41eb7-3e81-4fe2-a533-a80d9258d3fa.png",
+  "cut": true
+ },
+ {
+  "name": "pk-icetea-raw",
+  "url": "https://www.figma.com/api/mcp/asset/17fb4319-789a-4935-9d15-009a587679a5.png",
+  "cut": false
+ },
+ {
+  "name": "pk-icetea",
+  "url": "https://www.figma.com/api/mcp/asset/17fb4319-789a-4935-9d15-009a587679a5.png",
+  "cut": true
+ },
+ {
+  "name": "pk-non-raw",
+  "url": "https://www.figma.com/api/mcp/asset/b3dab5ed-0893-49e4-9a82-3dff6168a7bd.png",
+  "cut": false
+ },
+ {
+  "name": "pk-non",
+  "url": "https://www.figma.com/api/mcp/asset/b3dab5ed-0893-49e4-9a82-3dff6168a7bd.png",
+  "cut": true
+ },
+ {
+  "name": "pk-energy-raw",
+  "url": "https://www.figma.com/api/mcp/asset/0f459109-6ddb-444c-b810-a4f74780dda1.png",
+  "cut": false
+ },
+ {
+  "name": "pk-energy",
+  "url": "https://www.figma.com/api/mcp/asset/0f459109-6ddb-444c-b810-a4f74780dda1.png",
   "cut": true
  }
 ]
