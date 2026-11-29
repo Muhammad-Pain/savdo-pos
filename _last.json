@@ -1,6 +1,6 @@
 [
  {
-  "name": "fs-veg3-raw",
+  "name": "fs-spice1-raw",
   "ok": true,
   "size": [
    1024,
@@ -8,7 +8,7 @@
   ]
  },
  {
-  "name": "fs-veg3",
+  "name": "fs-spice1",
   "ok": true,
   "size": [
    1024,
@@ -16,7 +16,7 @@
   ]
  },
  {
-  "name": "fs-fruit3-raw",
+  "name": "fs-spice2-raw",
   "ok": true,
   "size": [
    1024,
@@ -24,23 +24,7 @@
   ]
  },
  {
-  "name": "fs-fruit3",
-  "ok": true,
-  "size": [
-   1024,
-   1024
-  ]
- },
- {
-  "name": "fs-misc-raw",
-  "ok": true,
-  "size": [
-   1024,
-   1024
-  ]
- },
- {
-  "name": "fs-misc",
+  "name": "fs-spice2",
   "ok": true,
   "size": [
    1024,
