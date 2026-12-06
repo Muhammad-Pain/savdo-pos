@@ -1,7 +1,7 @@
 // Сохтани сайт дар Vercel: бастаро аз GitHub (коммити муайян) мегирад, sha256-ро месанҷад ва мекушояд
 const z = require('zlib'), f = require('fs'), p = require('path'), https = require('https'), crypto = require('crypto');
-const URL = 'https://raw.githubusercontent.com/Muhammad-Pain/savdo-pos/c57a37f1b97bc47276532b286a985e6d8cc07d65/site.br';
-const SUM = 'df1b66191a872845ca20bf39742e28eda026d885463f41b92a0b1ac3bea01203';
+const URL = 'https://raw.githubusercontent.com/Muhammad-Pain/savdo-pos/abfac0a550a71a72bd7759dda8a91d6d2141d2e3/site.br';
+const SUM = 'e6fd582b55a21ee97e312b45ce760313231493456f8840cc45d2a85905cd93ab';
 const get = (u, n = 0) => new Promise((ok, bad) => https.get(u, r => {
   if (r.statusCode >= 300 && r.statusCode < 400 && r.headers.location && n < 5) return ok(get(r.headers.location, n + 1));
   if (r.statusCode !== 200) return bad(new Error('HTTP ' + r.statusCode));
