@@ -34,11 +34,11 @@ jobs:
         run: |
           mkdir hand | Out-Null
           Start-Process out/atlas-club-setup.exe -ArgumentList '/VERYSILENT','/SUPPRESSMSGBOXES','/pass=test1234' -Wait
-          $app = "$env:ProgramFiles\Atlas Club\AtlasClub.exe"
+          $app = "${env:ProgramFiles(x86)}\Atlas Club\AtlasClub.exe"
           $p = Start-Process $app -ArgumentList '--checkpass','test1234' -Wait -PassThru; "good pass: $($p.ExitCode)" | Tee-Object hand/test.txt
           $p = Start-Process $app -ArgumentList '--checkpass','wrong' -Wait -PassThru; "bad pass: $($p.ExitCode)" | Tee-Object hand/test.txt -Append
-          (Get-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Run').AtlasClub | Tee-Object hand/test.txt -Append
-          Add-Content "$env:ProgramFiles\Atlas Club\club.ini" "api=http://127.0.0.1:8099"
+          (Get-ItemProperty 'HKLM:\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Run').AtlasClub | Tee-Object hand/test.txt -Append
+          Add-Content "${env:ProgramFiles(x86)}\Atlas Club\club.ini" "api=http://127.0.0.1:8099"
           Add-Type -AssemblyName System.Windows.Forms, System.Drawing
           function Shot($n) { $b = [System.Windows.Forms.Screen]::PrimaryScreen.Bounds; $i = New-Object System.Drawing.Bitmap $b.Width, $b.Height; $g = [System.Drawing.Graphics]::FromImage($i); $g.CopyFromScreen($b.Location, [System.Drawing.Point]::Empty, $b.Size); $i.Save("$pwd\hand\$n.png") }
           Start-Process notepad
