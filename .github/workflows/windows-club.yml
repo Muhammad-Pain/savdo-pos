@@ -29,6 +29,7 @@ jobs:
           & $iscc "/DGH_RUN=${{ github.run_number }}" windows-club/club.iss
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
       - name: Install and try it (lock, open, time over)
+        timeout-minutes: 5
         shell: pwsh
         run: |
           mkdir hand | Out-Null

@@ -90,7 +90,7 @@ end;
 function NextButtonClick(CurPageID: Integer): Boolean;
 begin
   Result := True;
-  if CurPageID <> Pass.ID then
+  if WizardSilent or (CurPageID <> Pass.ID) then
     Exit;
   if (Pass.Values[0] = '') and HasOld then
     Exit;
