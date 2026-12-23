@@ -44,7 +44,7 @@ jobs:
           Start-Process notepad
           $s = Start-Process node -ArgumentList 'windows-club/stub.mjs' -PassThru -NoNewWindow
           $c = Start-Process $app -PassThru
-          Start-Sleep 6; Shot 'w1-lock'; Start-Sleep 9; Shot 'w2-open'; Start-Sleep 18; Shot 'w3-over'
+          Start-Sleep 6; Shot 'w1-lock'; Start-Sleep 9; Shot 'w2-open'; Start-Sleep 23; Shot 'w3-over'
           "alive: $(-not $c.HasExited)" | Tee-Object hand/test.txt -Append
           Stop-Process -Id $c.Id, $s.Id -Force
           & $app --shot windows-club/lock.json "$pwd\hand\w4-1080.png" 1920x1080; Start-Sleep 3
