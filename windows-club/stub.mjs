@@ -1,0 +1,4 @@
+import http from 'node:http'; import fs from 'node:fs'; const L = JSON.parse(fs.readFileSync(new URL('./lock.json', import.meta.url).pathname.replace(/^\/([A-Z]:)/, '$1'))); const t0 = Date.now(); let n = 0;
+http.createServer((q, r) => { let b = ''; q.on('data', d => b += d); q.on('end', () => { n++; const s = (Date.now() - t0) / 1000, o = { ...L, now: new Date().toISOString() }; if (n === 1) console.log(q.url, b.slice(0, 160));
+  if (s > 8 && s < 60) { if (s < 22) { o.pending = null; o.open = true; o.session = { id: 5, mode: 'timed', status: 'active', started_at: new Date(t0).toISOString(), run_from: new Date(t0).toISOString(), ends_at: new Date(t0 + 30000).toISOString(), acc_sec: 0, amount: 8 }; } else { r.statusCode = 500; return r.end('{}'); } }
+  r.setHeader('content-type', 'application/json'); r.end(JSON.stringify(o)); }); }).listen(8099);

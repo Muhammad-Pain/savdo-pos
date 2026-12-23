@@ -1,0 +1,58 @@
+name: Windows club locker
+on:
+  push:
+    branches: [windows-club]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: windows-club
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+      - name: Build
+        shell: pwsh
+        run: dotnet build windows-club/AtlasClub.csproj -c Release -o build --nologo
+      - name: Inno Setup
+        shell: pwsh
+        run: |
+          $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
+          if (-not (Test-Path $iscc)) { choco install innosetup -y --no-progress | Out-Null }
+          if (-not (Test-Path $iscc)) { $iscc = (Get-Command iscc -ErrorAction Stop).Source }
+          & $iscc "/DGH_RUN=${{ github.run_number }}" windows-club/club.iss
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Install and try it (lock, open, time over)
+        shell: pwsh
+        run: |
+          mkdir hand | Out-Null
+          Start-Process out/atlas-club-setup.exe -ArgumentList '/VERYSILENT','/SUPPRESSMSGBOXES','/pass=test1234' -Wait
+          $app = "$env:ProgramFiles\Atlas Club\AtlasClub.exe"
+          $p = Start-Process $app -ArgumentList '--checkpass','test1234' -Wait -PassThru; "good pass: $($p.ExitCode)" | Tee-Object hand/test.txt
+          $p = Start-Process $app -ArgumentList '--checkpass','wrong' -Wait -PassThru; "bad pass: $($p.ExitCode)" | Tee-Object hand/test.txt -Append
+          (Get-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Run').AtlasClub | Tee-Object hand/test.txt -Append
+          Add-Content "$env:ProgramFiles\Atlas Club\club.ini" "api=http://127.0.0.1:8099"
+          Add-Type -AssemblyName System.Windows.Forms, System.Drawing
+          function Shot($n) { $b = [System.Windows.Forms.Screen]::PrimaryScreen.Bounds; $i = New-Object System.Drawing.Bitmap $b.Width, $b.Height; $g = [System.Drawing.Graphics]::FromImage($i); $g.CopyFromScreen($b.Location, [System.Drawing.Point]::Empty, $b.Size); $i.Save("$pwd\hand\$n.png") }
+          Start-Process notepad
+          $s = Start-Process node -ArgumentList 'windows-club/stub.mjs' -PassThru -NoNewWindow
+          $c = Start-Process $app -PassThru
+          Start-Sleep 6; Shot 'w1-lock'; Start-Sleep 9; Shot 'w2-open'; Start-Sleep 18; Shot 'w3-over'
+          "alive: $(-not $c.HasExited)" | Tee-Object hand/test.txt -Append
+          Stop-Process -Id $c.Id, $s.Id -Force
+          & $app --shot windows-club/lock.json "$pwd\hand\w4-1080.png" 1920x1080; Start-Sleep 3
+      - name: Hand over (branch windows-club-build)
+        shell: bash
+        run: |
+          cp out/atlas-club-setup.exe hand/
+          cd hand && sha256sum atlas-club-setup.exe > SHA256SUMS
+          git init -q && git checkout -q -b windows-club-build
+          git config user.name "github-actions" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add . && git commit -q -m "Windows club build ${{ github.run_number }} from ${{ github.sha }}"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" windows-club-build
