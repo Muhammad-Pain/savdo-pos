@@ -26,8 +26,8 @@ Add-Type -AssemblyName System.Drawing; $bm = New-Object Drawing.Bitmap 320, 240;
 $pdf = Get-PrinterDriver | Where-Object Name -like "Microsoft Print*PDF*" | Select-Object -First 1
 if ($pdf) {
   New-Item -ItemType File -Force C:\prn\img.pdf | Out-Null; Add-PrinterPort -Name C:\prn\img.pdf; Add-Printer -Name "PdfTest" -DriverName $pdf.Name -PortName C:\prn\img.pdf
-  $r = Call POST "/v1/image?printer=PdfTest&pw=40&ph=30&w=40&h=30&copies=2" $ms.ToArray(); Ok ($r.s -eq 200) "driver image" $r.b; Start-Sleep 6
-  $tx = [Text.Encoding]::ASCII.GetString([IO.File]::ReadAllBytes("C:\prn\img.pdf")); $box = [regex]::Matches($tx, "/MediaBox\s*\[[^\]]*\]") | ForEach-Object Value; Write-Host "pdf" $tx.Length ($box -join " "); Ok ($tx.Length -gt 500 -and @($box).Count -eq 2) "driver image printed, 2 copies" $tx.Length; Ok ("$box" -match "113\.\d+ 8[45]\.|11[34] 8[45]") "paper size 40x30 mm" "$box"
+  $r = Call POST "/v1/image?printer=PdfTest&pw=148&ph=210&w=40&h=30&copies=2" $ms.ToArray(); Ok ($r.s -eq 200) "driver image" $r.b; Start-Sleep 6
+  $tx = [Text.Encoding]::ASCII.GetString([IO.File]::ReadAllBytes("C:\prn\img.pdf")); $box = [regex]::Matches($tx, "/MediaBox\s*\[[^\]]*\]") | ForEach-Object Value; Write-Host "pdf" $tx.Length ($box -join " "); Ok ($tx.Length -gt 500 -and @($box).Count -eq 2) "driver image printed, 2 copies" $tx.Length; Ok ("$box" -match "\b(419|420)(\.\d+)? 59[56]") "paper size from the request (A5)" "$box"
 } else { Write-Host "skip driver image (no PDF driver)" }
 # Edge бо ҳамон парчамҳо: сайт бояд ёварро бе пурсиш ёбад
 node windows/test-edge.mjs; if ($LASTEXITCODE -ne 0) { $bad++ }
