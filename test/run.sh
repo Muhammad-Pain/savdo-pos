@@ -10,7 +10,7 @@ adb shell "echo 'chrome --disable-fre --no-default-browser-check --no-first-run'
 for k in bozor admin; do adb install -r signed/atlas-$k.apk; adb shell pm verify-app-links --re-verify tj.atlas.$k; done; sleep 20
 for k in bozor admin; do adb shell pm get-app-links tj.atlas.$k | grep vercel; done >> "$OUT/links.txt"
 start admin; sleep 2; shot admin-splash; sleep 23; shot admin-1; top admin-1; home
-start bozor; sleep 20; shot bozor-1; top bozor-1; home
+start bozor; sleep 20; shot bozor-1; top bozor-1; adb shell input keyevent KEYCODE_BACK; sleep 2; top bozor-back; home
 start admin; sleep 12; shot admin-2; top admin-2; home
 adb shell am force-stop com.android.chrome; start admin; sleep 20; shot admin-3; top admin-3; home
 adb shell "am start -W -a android.intent.action.VIEW -c android.intent.category.BROWSABLE -d '$U/market.html#/shop/11?src=cd'"; sleep 18; shot bozor-shop; top bozor-shop; home

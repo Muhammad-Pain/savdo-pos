@@ -43,4 +43,12 @@ public class Launch extends LauncherActivity {
         ui.removeCallbacksAndMessages(null);
         super.onPause();
     }
+
+    // Кор анҷом шуд: Chrome дар ҳамин равзана кушода аст. Агар ин саҳифа зери он монад, баъди навшавии Chrome
+    // пахши аввали нишон барномаро танҳо мепӯшад.
+    @Override
+    protected void onStop() {
+        super.onStop();
+        if (!isChangingConfigurations() && !isFinishing()) finish();
+    }
 }
