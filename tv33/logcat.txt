@@ -1,0 +1,2 @@
+--------- beginning of main
+12-24 03:11:51.336  1116  1116 I AtlasTV : LOCK

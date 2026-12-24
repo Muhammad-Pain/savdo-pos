@@ -1,0 +1,8 @@
+      Window #3: WindowStateAnimator{aef341b AtlasTV}
+    mNumWindow=2 mCanAddInternalSystemWindow=false mAppOverlaySurfaces={Surface(name=AtlasTV)/@0xd96d2f6} mAlertWindowSurfaces={Surface(name=AtlasTV)/@0xd96d2f6} mClientDead=false mSurfaceSession=android.view.SurfaceSession@dc2f6f7
+  mCurrentFocus=Window{dc28ad8 u0 AtlasTV}
+    mFocusedWindow=Window{dc28ad8 u0 AtlasTV}
+    ITYPE_IME -> Window{dc28ad8 u0 AtlasTV}
+    WindowStateAnimator{aef341b AtlasTV}:
+  Window #1 Window{dc28ad8 u0 AtlasTV}:
+    WindowStateAnimator{aef341b AtlasTV}:

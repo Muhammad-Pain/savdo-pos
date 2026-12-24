@@ -1,0 +1,8 @@
+--------- beginning of main
+--------- beginning of system
+12-24 03:07:45.085  2377  2404 W AtlasTV : poll java.net.ConnectException: Failed to connect to /10.0.2.2:8099
+12-24 03:07:45.104  2377  2377 I AtlasTV : LOCK
+12-24 03:07:50.087  2377  2404 W AtlasTV : poll java.net.ConnectException: Failed to connect to /10.0.2.2:8099
+12-24 03:07:55.089  2377  2404 W AtlasTV : poll java.net.ConnectException: Failed to connect to /10.0.2.2:8099
+12-24 03:08:00.091  2377  2404 W AtlasTV : poll java.net.ConnectException: Failed to connect to /10.0.2.2:8099
+12-24 03:08:05.139  2377  2404 W AtlasTV : poll java.net.ConnectException: Failed to connect to /10.0.2.2:8099

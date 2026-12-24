@@ -1,0 +1,8 @@
+      Window #4: WindowStateAnimator{fb34cda AtlasTV}
+  mCurrentFocus=Window{a551dc1 u0 AtlasTV}
+    mFocusedWindow=Window{a551dc1 u0 AtlasTV}
+      ITYPE_IME -> Window{a551dc1 u0 AtlasTV}
+        mControlTarget=Window{a551dc1 u0 AtlasTV}
+  Window #1 Window{a551dc1 u0 AtlasTV}:
+    WindowStateAnimator{fb34cda AtlasTV}:
+  imeLayeringTarget in display# 0 Window{a551dc1 u0 AtlasTV}
