@@ -1,0 +1,64 @@
+name: Android TV APK
+on:
+  push:
+    branches: [android-tv]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: android-tv
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+      - name: Build
+        working-directory: tv
+        run: gradle --no-daemon --stacktrace assembleRelease assembleDebug
+      - name: Collect
+        run: |
+          mkdir -p out
+          cp tv/app/build/outputs/apk/release/*.apk out/atlas-tv-unsigned.apk
+          cp tv/app/build/outputs/apk/debug/*.apk atlas-tv-debug.apk
+          ls -la out atlas-tv-debug.apk
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - name: Android TV 11, overlay permission
+        continue-on-error: true
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 30
+          target: android-tv
+          arch: x86
+          profile: tv_1080p
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          script: bash test/run.sh out/tv30 0
+      - name: Android TV 13, remote lock (accessibility)
+        continue-on-error: true
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 33
+          target: android-tv
+          arch: x86
+          profile: tv_1080p
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          script: bash test/run.sh out/tv33 1
+      - name: Hand over (branch android-tv-build, signed by the maintainer)
+        if: always()
+        run: |
+          mkdir -p out && cd out
+          git init -q && git checkout -q -b android-tv-build
+          git config user.name "github-actions" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add . && git commit -q -m "Android TV build ${{ github.run_number }} from ${{ github.sha }}"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" android-tv-build
