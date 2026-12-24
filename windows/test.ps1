@@ -10,9 +10,9 @@ $p1 = Start-Process $Exe -ArgumentList "--bridge" -PassThru; Start-Sleep 3
 $i = Call GET "/v1/info"; Write-Host $i.b; $j = $i.b | ConvertFrom-Json
 Ok ($i.s -eq 200 -and $j.ver -eq "2.0") "info"; Ok (($j.printers | Where-Object { $_.name -eq "Receipt POS-58" }).port -like "*Receipt.bin") "printer list"
 $p2 = Start-Process $Exe -ArgumentList "--bridge" -PassThru; Start-Sleep 2; Ok ($p2.HasExited -and -not $p1.HasExited) "one helper only"
-$d = [byte[]](27, 64) + [Text.Encoding]::ASCII.GetBytes("ATLAS 12.50") + [byte[]](10, 29, 86, 66, 0, 27, 112, 0, 25, 250, 0, 255, 128)
+[byte[]]$d = [byte[]](27, 64) + [Text.Encoding]::ASCII.GetBytes("ATLAS 12.50") + [byte[]](10, 29, 86, 66, 0, 27, 112, 0, 25, 250, 0, 255, 128)
 $r = Call POST "/v1/raw?printer=Receipt%20POS-58" $d; Ok ($r.s -eq 200) "raw receipt" $r.b
-$t = [Text.Encoding]::ASCII.GetBytes("SIZE 40 mm,30 mm`r`nCLS`r`nPRINT 1,1`r`n"); $r = Call POST "/v1/raw?printer=Label%20XP-360B" $t; Ok ($r.s -eq 200) "raw label" $r.b
+[byte[]]$t = [Text.Encoding]::ASCII.GetBytes("SIZE 40 mm,30 mm`r`nCLS`r`nPRINT 1,1`r`n"); $r = Call POST "/v1/raw?printer=Label%20XP-360B" $t; Ok ($r.s -eq 200) "raw label" $r.b
 Start-Sleep 5
 $a = [IO.File]::ReadAllBytes("C:\prn\Receipt.bin"); Ok ([Convert]::ToBase64String($a) -eq [Convert]::ToBase64String($d)) "receipt bytes identical" ("got " + $a.Length + " " + [BitConverter]::ToString($a))
 $a = [IO.File]::ReadAllBytes("C:\prn\Label.bin"); Ok ([Convert]::ToBase64String($a) -eq [Convert]::ToBase64String($t)) "label bytes identical" ("got " + $a.Length)
@@ -27,7 +27,7 @@ $pdf = Get-PrinterDriver | Where-Object Name -like "Microsoft Print*PDF*" | Sele
 if ($pdf) {
   New-Item -ItemType File -Force C:\prn\img.pdf | Out-Null; Add-PrinterPort -Name C:\prn\img.pdf; Add-Printer -Name "PdfTest" -DriverName $pdf.Name -PortName C:\prn\img.pdf
   $r = Call POST "/v1/image?printer=PdfTest&pw=40&ph=30&w=40&h=30&copies=2" $ms.ToArray(); Ok ($r.s -eq 200) "driver image" $r.b; Start-Sleep 6
-  $tx = [Text.Encoding]::ASCII.GetString([IO.File]::ReadAllBytes("C:\prn\img.pdf")); $box = [regex]::Matches($tx, "/MediaBox\s*\[[^\]]*\]") | ForEach-Object Value; Write-Host "pdf" $tx.Length ($box -join " "); Ok ($tx.Length -gt 500) "driver image printed" $tx.Length
+  $tx = [Text.Encoding]::ASCII.GetString([IO.File]::ReadAllBytes("C:\prn\img.pdf")); $box = [regex]::Matches($tx, "/MediaBox\s*\[[^\]]*\]") | ForEach-Object Value; Write-Host "pdf" $tx.Length ($box -join " "); Ok ($tx.Length -gt 500 -and @($box).Count -eq 2) "driver image printed, 2 copies" $tx.Length; Ok ("$box" -match "113\.\d+ 8[45]\.|11[34] 8[45]") "paper size 40x30 mm" "$box"
 } else { Write-Host "skip driver image (no PDF driver)" }
 # Edge бо ҳамон парчамҳо: сайт бояд ёварро бе пурсиш ёбад
 node windows/test-edge.mjs; if ($LASTEXITCODE -ne 0) { $bad++ }

@@ -300,6 +300,13 @@ namespace AtlasKassa
             IntPtr m = Marshal.AllocHGlobal(need); try { return GetPrinterDriverW(h, null, 2, m, need, out need) && Marshal.ReadInt32(m) >= 4; } finally { Marshal.FreeHGlobal(m); }
         }
 
+        // Андозаи худи драйвер (масалан «40x30 mm»), агар бошад; вагарна — андозаи худӣ
+        private static PaperSize Paper(PrinterSettings ps, int w, int h)
+        {
+            try { foreach (PaperSize x in ps.PaperSizes) if (Math.Abs(x.Width - w) <= 6 && Math.Abs(x.Height - h) <= 6) return x; } catch { /* драйвер рӯйхат надод */ }
+            return new PaperSize("Atlas " + w + "x" + h, w, h) { RawKind = 256 };
+        }
+
         // Сурат тавассути драйвер (ба ҳар принтер мувофиқ): андозаҳо бо мм
         public static void Image(string name, byte[] png, double pw, double ph, double w, double h, int copies)
         {
@@ -308,7 +315,9 @@ namespace AtlasKassa
             {
                 doc.DocumentName = "Atlas"; doc.PrinterSettings.PrinterName = name; doc.PrintController = new StandardPrintController(); doc.OriginAtMargins = false;
                 doc.DefaultPageSettings.Margins = new Margins(0, 0, 0, 0); doc.DefaultPageSettings.Landscape = false;
-                doc.DefaultPageSettings.PaperSize = new PaperSize("Atlas", (int)Math.Round(pw / 25.4 * 100), (int)Math.Round(ph / 25.4 * 100));
+                PaperSize paper = Paper(doc.PrinterSettings, (int)Math.Round(pw / 25.4 * 100), (int)Math.Round(ph / 25.4 * 100));
+                doc.PrinterSettings.DefaultPageSettings.PaperSize = paper; doc.DefaultPageSettings.PaperSize = paper;
+                doc.QueryPageSettings += (o, e) => { e.PageSettings.PaperSize = paper; e.PageSettings.Landscape = false; };
                 int left = Math.Max(1, Math.Min(500, copies));
                 doc.PrintPage += (o, e) =>
                 {
