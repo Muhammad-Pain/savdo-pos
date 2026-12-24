@@ -1,0 +1,174 @@
+Current WebView Update Service state
+  Current WebView package (name, version): (com.google.android.webview, 113.0.5672.136)
+14
+##### A
+page http://localhost:8080/
+ua Mozilla/5.0 (Linux; Android 14; sdk_gphone64_x86_64 Build/UE1A.230829.050; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/113.0.5672.136 Mobile Safari/537.36 AtlasAndroid/1.0.5
+ver {"v":"savdo-v59"} native true
+sheet true
+picked false
+GALLERY => 
+##### B
+page http://localhost:8080/
+ua Mozilla/5.0 (Linux; Android 14; sdk_gphone64_x86_64 Build/UE1A.230829.050; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/113.0.5672.136 Mobile Safari/537.36 AtlasAndroid/1.0.5
+ver {"v":"savdo-v59"} native true
+sheet true
+picked false
+GALLERY => 
+##### C
+page http://localhost:8080/
+ua Mozilla/5.0 (Linux; Android 14; sdk_gphone64_x86_64 Build/UE1A.230829.050; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/113.0.5672.136 Mobile Safari/537.36 AtlasAndroid/1.0.5
+ver {"v":"savdo-v59"} native true
+sheet true
+picked false
+GALLERY => 
+12-24 16:50:18.422   520  2559 D CoreBackPreview: Window{267972b u0 Splash Screen tj.atlas.kassa EXITING}: Setting back callback null
+12-24 16:50:18.423   520  1747 W InputManager-JNI: Input channel object '267972b Splash Screen tj.atlas.kassa (client)' was disposed without first being removed with the input manager!
+12-24 16:50:18.574   520  2379 I ImeTracker: tj.atlas.kassa:6b874e48: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-24 16:50:18.574   520  2379 I ImeTracker: tj.atlas.kassa:6b874e48: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-24 16:50:18.580  1556  1556 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=tj.atlas.kassa fieldId=0 fieldName=null extras=null}, false)
+12-24 16:50:23.404  6299  6418 D ProfileInstaller: Installing profile for tj.atlas.kassa
+12-24 16:50:29.314  6299  6299 I AtlasPhoto: mode=0 intent=Intent { act=android.intent.action.GET_CONTENT cat=[android.intent.category.OPENABLE] typ=image/* (has extras) } multi=false cap=false
+12-24 16:50:29.320   828   862 V WindowManagerShell: Transition requested: android.os.BinderProxy@2ef729f TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=tj.atlas.kassa/.MainActivity } baseActivity=ComponentInfo{com.google.android.providers.media.module/com.android.providers.media.photopicker.PhotoPicke
+12-24 16:50:29.545   520   537 V WindowManager: Sent Transition #10 createdAt=12-24 16:50:29.317 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=tj.atlas.kassa/.MainActivity } baseActivity=ComponentInfo{com.google.android.providers.media.module/com.android.providers.media.photopicker.PhotoPi
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: Exception in upload method
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: com.google.android.apps.gsa.shared.r.d: Error code: 262182
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.ab.bk.d(PG:5)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.ar.d(PG:1)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.bo.b(PG:5)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.e.a(PG:2)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.a.run(PG:2)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.i(PG:1)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:12)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.c.a(PG:1)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.bu.cancel(PG:1)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:17)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.bk.b.h.run(PG:2)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.i(PG:1)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:12)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.aj.a(PG:2)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.c.a(PG:1)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.o.c(PG:2)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.r.a(PG:1)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.dc.a.c.e(PG:2)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.dc.a.c.c(PG:3)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.dc.a.e.a(PG:5)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.n.hh(PG:1)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.cd.g.a.f.e(PG:2)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:22)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.speech.k.a.g.ks(PG:6)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.o.e(PG:14)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.p.run(PG:1)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:2)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at java.lang.Thread.run(Thread.java:1012)
+12-24 16:52:09.430  1800  2299 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:5)
+12-24 16:52:17.569   520  2379 I ActivityManager: Force stopping tj.atlas.kassa appid=10192 user=0: from pid 6730
+12-24 16:52:17.570   520  2379 I ActivityManager: Killing 6299:tj.atlas.kassa/u0a192 (adj 101): stop tj.atlas.kassa due to from pid 6730
+12-24 16:52:17.572   520  2379 W ActivityTaskManager: Force removing ActivityRecord{5b1b16c u0 tj.atlas.kassa/.MainActivity t8 f}}: app died, no saved state
+12-24 16:52:17.643  1043  1043 D CarrierSvcBindHelper: onHandleForceStop: [tj.atlas.kassa]
+12-24 16:52:17.865   828   862 V WindowManagerShell: onTransitionReady android.os.BinderProxy@beec2e0: {id=11 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{5b1b16c u0 tj.atlas.kassa/.MainActivity)/@0xd496999 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{null m=TO_FRONT f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{d
+12-24 16:52:17.879   520   537 V WindowManager:     info={id=11 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{5b1b16c u0 tj.atlas.kassa/.MainActivity)/@0x1802759 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{null m=TO_FRONT f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{d475ba0 u0 com.google.android.providers.media.m
+12-24 16:52:17.882   828   862 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=11 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{5b1b16c u0 tj.atlas.kassa/.MainActivity)/@0xd496999 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{null m=TO_FRONT f=TRANSLUCENT|FILLS_TASK leash=Surface(n
+12-24 16:52:17.883   828   862 V WindowManagerShell: start default transition animation, info = {id=11 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{5b1b16c u0 tj.atlas.kassa/.MainActivity)/@0xd496999 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{null m=TO_FRONT f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{d475ba0 
+12-24 16:52:17.923   520  2159 V ActivityManager: Got obituary of 6299:tj.atlas.kassa
+12-24 16:52:17.924   520  2162 I WindowManager: WIN DEATH: Window{1d80702 u0 tj.atlas.kassa/tj.atlas.kassa.MainActivity}
+12-24 16:52:17.924   520  2162 W InputManager-JNI: Input channel object '1d80702 tj.atlas.kassa/tj.atlas.kassa.MainActivity (client)' was disposed without first being removed with the input manager!
+12-24 16:52:17.925   520   759 D ConnectivityService: releasing NetworkRequest [ REQUEST id=148, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: tj.atlas.kassa UnderlyingNetworks: Null] ] (release request)
+12-24 16:52:17.980   520  2162 W WindowManager: Exception thrown during dispatchAppVisibility Window{1d80702 u0 tj.atlas.kassa/tj.atlas.kassa.MainActivity EXITING}
+12-24 16:52:17.990   520  2379 V SplashScreenExceptionList: SplashScreen checking exception for package tj.atlas.kassa (target sdk:34) -> false
+12-24 16:52:17.995   828   862 V WindowManagerShell: Transition requested: android.os.BinderProxy@fa7f241 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=tj.atlas.kassa/.MainActivity } baseActivity=ComponentInfo{com.google.android.providers.media.module/com.android.providers.media.photopicker.PhotoPicke
+12-24 16:52:17.996   520  2379 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=tj.atlas.kassa/.MainActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-24 16:52:18.118   520   548 I ActivityManager: Start proc 6742:tj.atlas.kassa/u0a192 for next-top-activity {tj.atlas.kassa/tj.atlas.kassa.MainActivity}
+12-24 16:52:18.123  6742  6742 I tj.atlas.kassa: Late-enabling -Xcheck:jni
+12-24 16:52:18.136  6742  6742 I tj.atlas.kassa: Using CollectorTypeCC GC.
+12-24 16:52:18.137  6742  6742 W tj.atlas.kassa: Unexpected CPU variant for x86: x86_64.
+12-24 16:52:18.137  6742  6742 W tj.atlas.kassa: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-24 16:52:18.147   520   994 D CoreBackPreview: Window{a3ac6d7 u0 Splash Screen tj.atlas.kassa}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@281b9cf, mPriority=0, mIsAnimationCallback=false}
+12-24 16:52:18.493  6742  6742 W ziparchive: Unable to open '/data/app/~~s5mNUrkJHswdti7u9gPrfQ==/tj.atlas.kassa-95QxHxjiH0rEvtAzbd-rrg==/base.dm': No such file or directory
+12-24 16:52:18.493  6742  6742 W ziparchive: Unable to open '/data/app/~~s5mNUrkJHswdti7u9gPrfQ==/tj.atlas.kassa-95QxHxjiH0rEvtAzbd-rrg==/base.dm': No such file or directory
+12-24 16:52:18.515   520   537 V WindowManager: Sent Transition #12 createdAt=12-24 16:52:17.988 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=tj.atlas.kassa/.MainActivity } baseActivity=ComponentInfo{com.google.android.providers.media.module/com.android.providers.media.photopicker.PhotoPi
+12-24 16:52:18.515   520   537 V WindowManager:     info={id=12 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK|IS_BEHIND_STARTING_WINDOW leash=Surface(name=ActivityRecord{7ab357e u0 tj.atlas.kassa/.MainActivity)/@0x3051548 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2400) d=-1->0 r=-1->0:-1},{null m=TO_BACK f=TRANSLUCENT|FILLS_TASK|IS_BEHIND_STARTING_WINDOW leash=Surface(name=Acti
+12-24 16:52:18.527   828   862 V WindowManagerShell: onTransitionReady android.os.BinderProxy@fa7f241: {id=12 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK|IS_BEHIND_STARTING_WINDOW leash=Surface(name=ActivityRecord{7ab357e u0 tj.atlas.kassa/.MainActivity)/@0x39c216c sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2400) d=-1->0 r=-1->0:-1},{null m=TO_BACK f=TRANSLUCENT|FILLS_TASK|IS_
+12-24 16:52:18.527   828   862 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=12 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK|IS_BEHIND_STARTING_WINDOW leash=Surface(name=ActivityRecord{7ab357e u0 tj.atlas.kassa/.MainActivity)/@0x39c216c sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2400) d=-1->0 r=-1->0:-1},{null m=TO_BACK f=TRANSL
+12-24 16:52:18.528   828   862 V WindowManagerShell: start default transition animation, info = {id=12 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK|IS_BEHIND_STARTING_WINDOW leash=Surface(name=ActivityRecord{7ab357e u0 tj.atlas.kassa/.MainActivity)/@0x39c216c sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2400) d=-1->0 r=-1->0:-1},{null m=TO_BACK f=TRANSLUCENT|FILLS_TASK|IS_BEHIND_
+12-24 16:52:18.830  6742  6742 D nativeloader: Configuring clns-6 for other apk /data/app/~~s5mNUrkJHswdti7u9gPrfQ==/tj.atlas.kassa-95QxHxjiH0rEvtAzbd-rrg==/base.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~s5mNUrkJHswdti7u9gPrfQ==/tj.atlas.kassa-95QxHxjiH0rEvtAzbd-rrg==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/tj.atlas.kassa
+12-24 16:52:18.840  6742  6742 V GraphicsEnvironment: ANGLE GameManagerService for tj.atlas.kassa: false
+12-24 16:52:18.840  6742  6742 V GraphicsEnvironment: tj.atlas.kassa is not listed in per-application setting
+12-24 16:52:18.909  6742  6742 W tj.atlas.kassa: Entry not found
+12-24 16:52:18.922  6742  6742 W tj.atlas.kassa: Accessing hidden method Landroid/os/Trace;->isTagEnabled(J)Z (unsupported, reflection, allowed)
+12-24 16:52:18.922  6742  6742 W tj.atlas.kassa: Accessing hidden method Landroid/os/Trace;->traceBegin(JLjava/lang/String;)V (unsupported, reflection, allowed)
+12-24 16:52:18.922  6742  6742 W tj.atlas.kassa: Accessing hidden method Landroid/os/Trace;->traceEnd(J)V (unsupported, reflection, allowed)
+12-24 16:52:18.922  6742  6742 W tj.atlas.kassa: Accessing hidden method Landroid/os/Trace;->asyncTraceBegin(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+12-24 16:52:18.922  6742  6742 W tj.atlas.kassa: Accessing hidden method Landroid/os/Trace;->asyncTraceEnd(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+12-24 16:52:18.926  6742  6742 I cr_WVCFactoryProvider: Loaded version=113.0.5672.136 minSdkVersion=29 isBundle=false multiprocess=true packageId=2
+12-24 16:52:18.931  6742  6766 I cr_VariationsUtils: Failed reading seed file "/data/user/0/tj.atlas.kassa/app_webview/variations_seed_new"
+12-24 16:52:18.937  6742  6742 I cr_LibraryLoader: Successfully loaded native library
+12-24 16:52:18.938  6742  6742 I cr_CachingUmaRecorder: Flushed 8 samples from 8 histograms.
+12-24 16:52:18.941  6742  6742 I cr_VariationsUtils: Loaded seed with age 265s
+12-24 16:52:18.967   520   548 I ActivityManager: Start proc 6769:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i2 for  {tj.atlas.kassa/org.chromium.content.app.SandboxedProcessService0:0}
+12-24 16:52:18.973  6769  6769 I cr_WebViewApkApp: Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-24 16:52:18.975  6769  6769 I cr_ChildProcessService: Creating new ChildProcessService pid=6769
+12-24 16:52:19.002  6742  6797 E chromium: [ERROR:simple_version_upgrade.cc(152)] Failed to write a new fake index.
+12-24 16:52:19.041   520   994 D ConnectivityService: requestNetwork for uid/pid:10192/6742 activeRequest: null callbackRequest: 153 [NetworkRequest [ REQUEST id=154, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: tj.atlas.kassa UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-24 16:52:19.042   520   752 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=154, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: tj.atlas.kassa UnderlyingNetworks: Null] ]
+12-24 16:52:19.042   520   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=154, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: tj.atlas.kassa UnderlyingNetworks: Null] ]
+12-24 16:52:19.042   520   752 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=154, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: tj.atlas.kassa UnderlyingNetworks: Null] ]
+12-24 16:52:19.042   520   752 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=154, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: tj.atlas.kassa UnderlyingNetworks: Null] ]
+12-24 16:52:19.058  6742  6742 I AtlasPhoto: MODE C
+12-24 16:52:19.067  6742  6790 W cr_media: BLUETOOTH_CONNECT permission is missing.
+12-24 16:52:19.067  6742  6790 W cr_media: registerBluetoothIntentsIfNeeded: Requires BLUETOOTH permission
+12-24 16:52:19.080  6769  6789 I cr_LibraryLoader: Successfully loaded native library
+12-24 16:52:19.080  6769  6789 I cr_CachingUmaRecorder: Flushed 2 samples from 2 histograms.
+12-24 16:52:19.144   520  2162 D CoreBackPreview: Window{a46625f u0 tj.atlas.kassa/tj.atlas.kassa.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@34ce9b0, mPriority=0, mIsAnimationCallback=false}
+12-24 16:52:19.362   520   537 W ziparchive: Unable to open '/data/app/~~s5mNUrkJHswdti7u9gPrfQ==/tj.atlas.kassa-95QxHxjiH0rEvtAzbd-rrg==/base.dm': No such file or directory
+12-24 16:52:19.370   520   537 I ActivityTaskManager: Displayed tj.atlas.kassa/.MainActivity for user 0: +1s427ms
+12-24 16:52:19.412   520  2162 D CoreBackPreview: Window{a3ac6d7 u0 Splash Screen tj.atlas.kassa EXITING}: Setting back callback null
+12-24 16:52:19.414   520  2379 W InputManager-JNI: Input channel object 'a3ac6d7 Splash Screen tj.atlas.kassa (client)' was disposed without first being removed with the input manager!
+12-24 16:52:19.426   520  2162 I ImeTracker: tj.atlas.kassa:f04c2721: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-24 16:52:19.426   520  2162 I ImeTracker: tj.atlas.kassa:f04c2721: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-24 16:52:19.430  1556  1556 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=tj.atlas.kassa fieldId=0 fieldName=null extras=null}, false)
+12-24 16:52:24.746  6742  6845 D ProfileInstaller: Installing profile for tj.atlas.kassa
+12-24 16:52:30.281  6742  6742 I AtlasPhoto: mode=0 intent=Intent { act=android.intent.action.GET_CONTENT cat=[android.intent.category.OPENABLE] typ=image/* (has extras) } multi=false cap=false
+12-24 16:52:30.285   828   862 V WindowManagerShell: Transition requested: android.os.BinderProxy@c68f0a3 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=tj.atlas.kassa/.MainActivity } baseActivity=ComponentInfo{com.google.android.providers.media.module/com.android.providers.media.photopicker.PhotoPicke
+12-24 16:52:30.430   520   537 V WindowManager: Sent Transition #13 createdAt=12-24 16:52:30.282 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=tj.atlas.kassa/.MainActivity } baseActivity=ComponentInfo{com.google.android.providers.media.module/com.android.providers.media.photopicker.PhotoPi
+12-24 16:52:30.547   520   540 W ProcessStats: Tracking association SourceState{6045121 tj.atlas.kassa/10192 BTop #12901} whose proc state 2 is better than process ProcessState{80baf60 com.google.android.gms.persistent/10131 pkg=com.google.android.gms} proc state 4 (73 skipped)
+12-24 16:52:41.839   520  2062 W ProcessStats: Tracking association SourceState{6045121 tj.atlas.kassa/10192 BTop #12937} whose proc state 2 is better than process ProcessState{80baf60 com.google.android.gms.persistent/10131 pkg=com.google.android.gms} proc state 4 (57 skipped)
+12-24 16:52:52.558   520   547 W ProcessStats: Tracking association SourceState{6045121 tj.atlas.kassa/10192 BTop #12964} whose proc state 2 is better than process ProcessState{80baf60 com.google.android.gms.persistent/10131 pkg=com.google.android.gms} proc state 4 (50 skipped)
