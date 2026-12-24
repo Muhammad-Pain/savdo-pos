@@ -8,13 +8,16 @@ const tap = (xml, re) => { for (const m of xml.matchAll(/<node [^>]*>/g)) { cons
 
 const until = async (f, ms = 40000) => { const t = Date.now(); let r; while (Date.now() - t < ms) { r = await f(); if (r) return r; await wait(1500); } return r; };
 console.log('ver', await ev(`fetch('version.json').then(r=>r.text())`), 'native', await ev('!!window.AtlasNative'));
-await ev(`(()=>{const d=document.createElement('label');d.id='lb';d.innerHTML='<input type="file" accept="image/*" multiple hidden id="tf">';document.body.append(d);window.R='';const f=document.getElementById('tf');f.oncancel=()=>{R='cancel event'};f.onchange=async()=>{const o=[];for(const x of f.files){const u=URL.createObjectURL(x),i=new Image();const l=await new Promise(r=>{i.onload=()=>r(i.naturalWidth+'x'+i.naturalHeight);i.onerror=()=>r('IMG ERR');i.src=u});o.push([x.name,x.type,x.size,l].join(' '))}R='files '+f.files.length+' '+JSON.stringify(o)}})()`);
-// 1) Галерея
-await ev(`document.getElementById('lb').click()`, true); console.log('sheet', await until(() => ev(`!!document.querySelector('.ph-src [data-gal]')`), 10000)); await wait(800); shot('1-sheet');
+
+await ev(`(()=>{const d=document.createElement('label');d.id='lb';d.innerHTML='<input type="file" accept="image/*" multiple hidden id="tf">';document.body.append(d);window.R='';const f=document.getElementById('tf');
+const im=(b)=>{const u=URL.createObjectURL(b),i=new Image();return new Promise(r=>{i.onload=()=>r('OK '+i.naturalWidth+'x'+i.naturalHeight);i.onerror=()=>r('IMG ERR');i.src=u})};
+const T=async(n,g)=>{let r;try{r=await Promise.race([g(),new Promise(r=>setTimeout(()=>r('TIMEOUT'),6000))])}catch(e){r='ERR '+e.name+': '+e.message}return n+' -> '+r};
+f.oncancel=()=>{R='cancel event'};f.onchange=async()=>{const x=f.files[0],o=[x.name,x.type,x.size,'mod '+x.lastModified+' now '+Date.now()];
+o.push(await T('img blob url',()=>im(x)));o.push(await T('arrayBuffer',async()=>{const a=new Uint8Array(await x.arrayBuffer());return a.length+' first '+[...a.slice(0,4)]}));
+o.push(await T('buffer->blob->img',async()=>im(new Blob([await x.arrayBuffer()],{type:'image/jpeg'}))));o.push(await T('reader',()=>new Promise((r,j)=>{const q=new FileReader();q.onload=()=>r(q.result.length);q.onerror=()=>j(q.error);q.readAsDataURL(x)})));
+o.push(await T('slice',async()=>(await x.slice(0,100).arrayBuffer()).byteLength));o.push(await T('fetch blob',async()=>{const q=await fetch(URL.createObjectURL(x));return q.status+' '+(await q.arrayBuffer()).byteLength}));o.push(await T('bitmap',async()=>{const b=await createImageBitmap(x);return b.width+'x'+b.height}));o.push(await T('img again',()=>im(x)));R=o.join('\\n   ')}})()`);
+const st = () => { try { return String(sh('shell ls -la --time-style=full-iso /sdcard/Pictures/')) + sh('shell date'); } catch (e) { return ''; } }; console.log(st());
+await ev(`document.getElementById('lb').click()`, true); console.log('sheet', await until(() => ev(`!!document.querySelector('.ph-src [data-gal]')`), 10000)); await wait(800);
 await ev(`document.querySelector('.ph-src [data-gal]').click()`, true); let x = '';
-const got = await until(async () => { x = dump(); return tap(x, /Photo taken|photo\d\.jpg/i); }); console.log('picked', got); await wait(3000); shot('2-picked'); x = dump(); tap(x, /^(Add|Done|Open|Select)\b/); await until(() => ev('window.R'), 20000); console.log('GALLERY =>', await ev('window.R')); shot('3-after');
-// 2) Камера
-await ev(`window.R=''`); await ev(`document.getElementById('lb').click()`, true); await until(() => ev(`!!document.querySelector('.ph-src [data-cam]')`), 10000); await wait(500);
-await ev(`document.querySelector('.ph-src [data-cam]').click()`, true); await wait(2500); x = dump(); shot('4-perm'); console.log('perm', tap(x, /While using the app/i));
-console.log('camera ready', await until(() => ev(`!!document.querySelector('.ph-shot:not([disabled])')`), 30000)); await wait(2500); shot('5-camera'); await ev(`document.querySelector('.ph-shot')?.click()`, true); await until(() => ev('window.R'), 15000); console.log('CAMERA =>', await ev('window.R')); shot('6-end');
+const got = await until(async () => { x = dump(); return tap(x, /Photo taken|photo\d\.jpg/i); }); console.log('picked', got); await wait(3000); x = dump(); tap(x, /^(Add|Done|Open|Select)\b/); await until(() => ev('window.R'), 60000); console.log('GALLERY =>', await ev('window.R')); shot('3-after');
 process.exit(0);
