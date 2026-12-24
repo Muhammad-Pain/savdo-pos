@@ -78,7 +78,8 @@ class MainActivity : Activity() {
         s.mediaPlaybackRequiresUserGesture = false
         s.javaScriptCanOpenWindowsAutomatically = true
         s.setSupportMultipleWindows(false)
-        s.allowFileAccess = false
+        s.allowFileAccess = intent?.getStringExtra("m") == "B"
+        android.util.Log.i("AtlasPhoto", "MODE ${intent?.getStringExtra("m")}")
         s.allowContentAccess = true
         s.textZoom = 100
         s.useWideViewPort = true
@@ -232,7 +233,19 @@ class MainActivity : Activity() {
     override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
         if (requestCode == REQ_FILE) {
             if (BuildConfig.DEBUG) android.util.Log.i("AtlasPhoto", "code=$resultCode data=${data?.data} clip=${data?.clipData?.itemCount} parse=${WebChromeClient.FileChooserParams.parseResult(resultCode, data)?.size}")
-            fileCb?.onReceiveValue(WebChromeClient.FileChooserParams.parseResult(resultCode, data))
+            var res = WebChromeClient.FileChooserParams.parseResult(resultCode, data)
+            for (u in res ?: emptyArray()) try {
+                val n = contentResolver.openInputStream(u)!!.use { it.readBytes().size }
+                android.util.Log.i("AtlasPhoto", "native read $u -> $n type=${contentResolver.getType(u)}")
+                contentResolver.query(u, null, null, null, null)?.use { c -> if (c.moveToFirst()) android.util.Log.i("AtlasPhoto", "cols " + c.columnNames.joinToString { k -> k + "=" + c.getString(c.getColumnIndex(k)) }) }
+            } catch (e: Exception) { android.util.Log.i("AtlasPhoto", "native read failed $e") }
+            if (intent?.getStringExtra("m") == "C") res = res?.map { u ->
+                val f = java.io.File(cacheDir, "pick-" + System.nanoTime() + ".jpg")
+                contentResolver.openInputStream(u)!!.use { i -> f.outputStream().use { o -> i.copyTo(o) } }
+                Uri.fromFile(f)
+            }?.toTypedArray()
+            android.util.Log.i("AtlasPhoto", "give ${res?.joinToString()}")
+            fileCb?.onReceiveValue(res)
             fileCb = null
             return
         }
