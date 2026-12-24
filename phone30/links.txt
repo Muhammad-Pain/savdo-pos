@@ -1,0 +1,8 @@
+    versionName=83.0.4103.106
+admin-1:     mResumedActivity: ActivityRecord{383fd3d u0 com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity t9}
+bozor-1:     mResumedActivity: ActivityRecord{f203bad u0 com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity t10}
+bozor-back:     mResumedActivity: ActivityRecord{c023dcf u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t8}
+admin-2:     mResumedActivity: ActivityRecord{383fd3d u0 com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity t9}
+admin-3:     mResumedActivity: ActivityRecord{b136cd8 u0 com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity t11}
+bozor-shop:     mResumedActivity: ActivityRecord{b4af7ff u0 com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity t12}
+bozor-2:     mResumedActivity: ActivityRecord{b4af7ff u0 com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity t12}

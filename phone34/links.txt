@@ -1,0 +1,10 @@
+    versionName=113.0.5672.136
+      atlas-kassa.vercel.app: verified
+      atlas-kassa.vercel.app: verified
+admin-1:     topResumedActivity=ActivityRecord{4751ae9 u0 com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity t8}
+bozor-1:     topResumedActivity=ActivityRecord{ce7153a u0 com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity t9}
+bozor-back:       topResumedActivity=ActivityRecord{554b87a u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7}
+admin-2:     topResumedActivity=ActivityRecord{4751ae9 u0 com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity t8}
+admin-3:     topResumedActivity=ActivityRecord{b05d8d8 u0 com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity t10}
+bozor-shop:     topResumedActivity=ActivityRecord{8a139fe u0 com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity t11}
+bozor-2:     topResumedActivity=ActivityRecord{8a139fe u0 com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity t11}
