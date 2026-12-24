@@ -24,8 +24,6 @@ jobs:
           Get-ChildItem build
       - name: Test helper
         shell: pwsh
-        env:
-          BYPASS_CSP: '1'
         run: ./windows/test.ps1
       - name: Inno Setup
         shell: pwsh
