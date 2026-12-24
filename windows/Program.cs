@@ -1,15 +1,17 @@
-// «Атлас — касса» барои Windows.
+﻿// «Атлас — касса» барои Windows.
 // Кассаро дар равзанаи алоҳида (бе навори браузер) бо муҳаррики Microsoft Edge ё Google Chrome мекушояд:
 //  • ҳама имкониятҳои сайт: принтерҳои USB/COM/Bluetooth, сканер, микрофон ва ёрдамчии овозӣ;
 //  • бе интернет то 24 соат кор мекунад (service worker) ва баъд маълумотро худкор мефиристад;
 //  • чек бе тирезаи иловагӣ ба принтери асосии Windows чоп мешавад (--kiosk-printing);
-//  • маълумоти касса дар профили алоҳида меистад — бо браузери шахсӣ омехта намешавад.
+//  • маълумоти касса дар профили алоҳида меистад — бо браузери шахсӣ омехта намешавад;
+//  • «ёвар» (Bridge.cs): чек, стикер, қуттии пул ва тарозу бевосита, бе ёрии браузер.
 using System;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.IO;
 using System.Reflection;
 using System.Text;
+using System.Threading;
 using System.Windows.Forms;
 using Microsoft.Win32;
 
@@ -27,13 +29,15 @@ namespace AtlasKassa
                 string dir = Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location) ?? ".";
                 Dictionary<string, string> ini = ReadIni(Path.Combine(dir, "atlas.ini"));
 
+                if (Array.IndexOf(args, "--bridge") >= 0) { Helper(ini, null); return 0; }   // танҳо ёвар (санҷиш, браузери дигар)
+
                 string page = "index.html";
                 foreach (string a in args)
                 {
                     if (a == "--market") page = "market.html";
                     else if (a == "--courier") page = "courier.html";
                 }
-                string url = Site + page + "?app=win";
+                string url = Site + page + "?app=win&wv=2";
 
                 string data = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "AtlasKassa", "Browser");
                 Directory.CreateDirectory(data);
@@ -59,18 +63,43 @@ namespace AtlasKassa
                     "--no-default-browser-check",
                     "--start-maximized",
                     "--autoplay-policy=no-user-gesture-required",
-                    "--disable-features=Translate,msEdgeSidebarV2,msUndersideButton,msImplicitSignin,msEdgeShopping,EdgeCollections",
+                    // касса дар паси тирезаи дигар ҳам кор мекунад: занги фармоиш ва тарозу намеистанд
+                    "--disable-background-timer-throttling",
+                    "--disable-backgrounding-occluded-windows",
+                    "--disable-renderer-backgrounding",
+                    // пайваст ба «ёвар» (127.0.0.1) бе пурсиш
+                    "--disable-features=Translate,msEdgeSidebarV2,msUndersideButton,msImplicitSignin,msEdgeShopping,EdgeCollections,LocalNetworkAccessChecks,LocalNetworkAccessChecksWarn,LocalNetworkAccessChecksSplitPermissions,PrivateNetworkAccessSendPreflights,PrivateNetworkAccessRespectPreflightResults,BlockInsecurePrivateNetworkRequests",
                 };
                 if (Get(ini, "silent_print", "1") != "0") argv.Add("--kiosk-printing");
                 if (Get(ini, "fullscreen", "0") == "1") argv.Add("--start-fullscreen");
 
-                Process.Start(new ProcessStartInfo(exe, string.Join(" ", argv)) { UseShellExecute = false, WorkingDirectory = dir });
+                Process br = Process.Start(new ProcessStartInfo(exe, string.Join(" ", argv)) { UseShellExecute = false, WorkingDirectory = dir });
+                Helper(ini, br);
                 return 0;
             }
             catch (Exception e)
             {
                 MessageBox.Show("Касса кушода нашуд:\n" + e.Message + "\n\nСайт: " + Site, "Атлас — касса", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return 1;
+            }
+        }
+
+        // Ёвар то вақте касса кушода аст кор мекунад; дар як вақт танҳо якто
+        private static void Helper(Dictionary<string, string> ini, Process browser)
+        {
+            bool mine;
+            using (var mx = new Mutex(true, @"Local\AtlasKassaBridge", out mine))
+            {
+                if (!mine) return;
+                var b = new Bridge(Get(ini, "origin", Site));
+                if (!b.Start()) return;
+                while (true)
+                {
+                    Thread.Sleep(3000);
+                    bool open = false; try { open = browser != null && !browser.HasExited; } catch { /* */ }
+                    if (!open && (DateTime.UtcNow - b.LastSeen).TotalSeconds > 200) break;
+                }
+                GC.KeepAlive(mx);
             }
         }
 

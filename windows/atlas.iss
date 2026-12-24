@@ -1,5 +1,5 @@
 ﻿; Насбкунандаи «Атлас — касса» барои Windows (Inno Setup 6)
-#define AppVer "1.0.0"
+#define AppVer "2.0.0"
 #ifdef GH_RUN
   #define AppVerFull AppVer + "." + GH_RUN
 #else
@@ -71,3 +71,16 @@ Name: "{userstartup}\Атлас — касса"; Filename: "{app}\AtlasKassa.exe
 
 [Run]
 Filename: "{app}\AtlasKassa.exe"; Description: "{cm:Launch}"; Flags: nowait postinstall skipifsilent
+
+[UninstallRun]
+Filename: "{sys}\taskkill.exe"; Parameters: "/F /IM AtlasKassa.exe"; Flags: runhidden; RunOnceId: "StopHelper"
+
+[Code]
+// «Ёвар»-и нусхаи пешина файлро банд медорад — пеш аз насб мебандем (равзанаи касса кушода мемонад)
+function PrepareToInstall(var NeedsRestart: Boolean): String;
+var R: Integer;
+begin
+  Exec(ExpandConstant('{sys}\taskkill.exe'), '/F /IM AtlasKassa.exe', '', SW_HIDE, ewWaitUntilTerminated, R);
+  Sleep(400);
+  Result := '';
+end;

@@ -22,6 +22,11 @@ jobs:
         run: |
           dotnet build windows/AtlasKassa.csproj -c Release -o build --nologo
           Get-ChildItem build
+      - name: Test helper
+        shell: pwsh
+        env:
+          BYPASS_CSP: '1'
+        run: ./windows/test.ps1
       - name: Inno Setup
         shell: pwsh
         run: |
