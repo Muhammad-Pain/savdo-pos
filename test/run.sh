@@ -1,0 +1,9 @@
+#!/bin/bash
+set -x; OUT=$1; mkdir -p "$OUT"
+adb wait-for-device; adb shell dumpsys package com.google.android.webview | grep versionName | head -1 > "$OUT/log.txt"
+for i in 1 2 3; do convert -size 900x700 "plasma:red-blue" -gravity center -pointsize 120 -annotate 0 "PHOTO $i" /tmp/p$i.jpg; adb push /tmp/p$i.jpg /sdcard/Pictures/photo$i.jpg; adb shell am broadcast -a android.intent.action.MEDIA_SCANNER_SCAN_FILE -d file:///sdcard/Pictures/photo$i.jpg; done
+adb install -r kassa-debug.apk; adb logcat -c; adb shell am start -W -n tj.atlas.kassa/.MainActivity; sleep 20
+PID=$(adb shell pidof tj.atlas.kassa | tr -d '\r'); adb forward tcp:9333 localabstract:webview_devtools_remote_$PID
+node test/photo.mjs "$OUT" >> "$OUT/log.txt" 2>&1
+adb logcat -d -s AtlasPhoto:* AndroidRuntime:E >> "$OUT/log.txt"; cat "$OUT/log.txt"
+exit 0

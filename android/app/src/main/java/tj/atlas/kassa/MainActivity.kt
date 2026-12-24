@@ -126,6 +126,7 @@ class MainActivity : Activity() {
             override fun onShowFileChooser(view: WebView, cb: ValueCallback<Array<Uri>>, params: FileChooserParams): Boolean {
                 fileCb?.onReceiveValue(null)
                 fileCb = cb
+                if (BuildConfig.DEBUG) params.createIntent().let { android.util.Log.i("AtlasPhoto", "mode=${params.mode} intent=$it multi=${it.getBooleanExtra(Intent.EXTRA_ALLOW_MULTIPLE, false)} cap=${params.isCaptureEnabled}") }
                 return try {
                     startActivityForResult(params.createIntent(), REQ_FILE)
                     true
@@ -230,6 +231,7 @@ class MainActivity : Activity() {
 
     override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
         if (requestCode == REQ_FILE) {
+            if (BuildConfig.DEBUG) android.util.Log.i("AtlasPhoto", "code=$resultCode data=${data?.data} clip=${data?.clipData?.itemCount} parse=${WebChromeClient.FileChooserParams.parseResult(resultCode, data)?.size}")
             fileCb?.onReceiveValue(WebChromeClient.FileChooserParams.parseResult(resultCode, data))
             fileCb = null
             return
