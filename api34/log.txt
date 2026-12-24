@@ -1,0 +1,71 @@
+    versionName=113.0.5672.136
+node:internal/deps/undici/undici:15503
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:15503:13
+    at async file:///home/runner/work/savdo-pos/savdo-pos/test/photo.mjs:3:21 {
+  [cause]: SocketError: other side closed
+      at Socket.<anonymous> (node:internal/deps/undici/undici:6581:28)
+      at Socket.emit (node:events:531:35)
+      at endReadableNT (node:internal/streams/readable:1698:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+    code: 'UND_ERR_SOCKET',
+    socket: {
+      localAddress: '127.0.0.1',
+      localPort: 54394,
+      remoteAddress: '127.0.0.1',
+      remotePort: 9333,
+      remoteFamily: 'IPv4',
+      timeout: undefined,
+      bytesWritten: 173,
+      bytesRead: 0
+    },
+    [Symbol(undici.error.UND_ERR)]: true,
+    [Symbol(undici.error.UND_ERR_SOCKET)]: true
+  }
+}
+
+Node.js v22.24.0
+12-24 16:41:34.099  4425  4565 I cr_CronetLibraryLoader: Cronet version: 113.0.5672.51, arch: x86_64
+12-24 16:41:34.801   525   902 I AppsFilter: interaction: PackageSetting{d633586 tj.atlas.kassa/10192} -> PackageSetting{59f94a4 com.google.android.soundpicker/10137} BLOCKED
+12-24 16:41:34.806   525   902 I AppsFilter: interaction: PackageSetting{d633586 tj.atlas.kassa/10192} -> PackageSetting{5915f01 com.android.wallpaper.livepicker/10090} BLOCKED
+12-24 16:41:34.844  5041  5041 I cr_WVCFactoryProvider: Loaded version=113.0.5672.136 minSdkVersion=29 isBundle=false multiprocess=true packageId=2
+12-24 16:41:34.868  5041  5095 I cr_VariationsUtils: Failed reading seed file "/data/user/0/tj.atlas.kassa/app_webview/variations_seed_new"
+12-24 16:41:34.868  5041  5095 I cr_VariationsUtils: Failed reading seed file "/data/user/0/tj.atlas.kassa/app_webview/variations_seed"
+12-24 16:41:34.870  5041  5095 I cr_VariationsUtils: Requesting new seed from IVariationsSeedServer
+12-24 16:41:34.880  4425  5065 I cr_CronetUrlRequestContext: destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@39ae48f
+12-24 16:41:34.894  5041  5041 I cr_LibraryLoader: Successfully loaded native library
+12-24 16:41:34.895  5041  5041 I cr_CachingUmaRecorder: Flushed 8 samples from 8 histograms.
+12-24 16:41:35.107   525   553 I ActivityManager: Start proc 5102:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {tj.atlas.kassa/org.chromium.content.app.SandboxedProcessService0:0}
+12-24 16:41:35.311  5041  5110 E chromium: [ERROR:simple_file_enumerator.cc(21)] opendir /data/user/0/tj.atlas.kassa/cache/WebView/Default/HTTP Cache/Code Cache/wasm: No such file or directory (2)
+12-24 16:41:35.311  5041  5110 E chromium: [ERROR:simple_index_file.cc(614)] Could not reconstruct index from disk
+12-24 16:41:35.313  5041  5121 E chromium: [ERROR:simple_file_enumerator.cc(21)] opendir /data/user/0/tj.atlas.kassa/cache/WebView/Default/HTTP Cache/Code Cache/js: No such file or directory (2)
+12-24 16:41:35.313  5041  5121 E chromium: [ERROR:simple_index_file.cc(614)] Could not reconstruct index from disk
+12-24 16:41:35.419  5102  5102 I cr_WebViewApkApp: Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-24 16:41:35.473  5102  5102 I cr_ChildProcessService: Creating new ChildProcessService pid=5102
+12-24 16:41:35.478   525   553 I ActivityManager: Start proc 5138:com.google.android.webview:webview_apk/u0a134 for service {com.google.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService}
+12-24 16:41:35.675  5041  5122 W cr_media: BLUETOOTH_CONNECT permission is missing.
+12-24 16:41:35.675  5041  5122 W cr_media: registerBluetoothIntentsIfNeeded: Requires BLUETOOTH permission
+12-24 16:41:35.709  5102  5137 I cr_LibraryLoader: Successfully loaded native library
+12-24 16:41:35.709  5102  5137 I cr_CachingUmaRecorder: Flushed 2 samples from 2 histograms.
+12-24 16:41:36.100  5138  5138 I cr_WebViewApkApp: Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:webview_apk
+12-24 16:41:36.226  3137  3311 I cr_VariationsUtils: Throttling seed download job
+12-24 16:41:36.226  3137  3311 I cr_VariationsUtils: Writing new seed to app's data directory
+12-24 16:41:36.355  5138  5138 I cr_LibraryLoader: Successfully loaded native library
+12-24 16:41:36.588  5138  5182 W cr_AWNetworkFetcherTask: IOException during downloadToFile.
+12-24 16:41:36.588  5138  5182 W cr_AWNetworkFetcherTask: java.io.IOException: Cleartext HTTP traffic to edgedl.me.gvt1.com not permitted
+12-24 16:41:36.588  5138  5182 W cr_AWNetworkFetcherTask: 	at com.android.okhttp.HttpHandler$CleartextURLFilter.checkURLPermitted(HttpHandler.java:127)
+12-24 16:41:36.588  5138  5182 W cr_AWNetworkFetcherTask: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:462)
+12-24 16:41:36.588  5138  5182 W cr_AWNetworkFetcherTask: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:411)
+12-24 16:41:36.588  5138  5182 W cr_AWNetworkFetcherTask: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponseCode(HttpURLConnectionImpl.java:542)
+12-24 16:41:36.588  5138  5182 W cr_AWNetworkFetcherTask: 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:48)
+12-24 16:41:37.802  1682  2029 I MediaApplication: PhotoPickerSettingsActivity is now disabled.
+12-24 16:41:37.802  1682  2029 I MediaProvider: Changed PhotoPickerGetContentActivity component state to STATE_ENABLED ( 1 )
+12-24 16:41:37.806  1682  2029 I MediaProvider: Changed PhotoPickerUserSelectActivity component state to STATE_ENABLED ( 1 )
+12-24 16:41:43.445  4425  5069 D cevx    : Starting download: https://c.tenor.com/L-cr_zEMUKIAAAAk/tenor.gif
+12-24 16:41:43.445  4425  5069 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/L-cr_zEMUKIAAAAk/tenor.gif)
+12-24 16:41:50.565   525  2048 W ActivityManager: Exception when unbinding service tj.atlas.kassa/org.chromium.content.app.SandboxedProcessService0:0
+12-24 16:41:50.566   525  2048 I ActivityManager: Killing 5102:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a192i0 (adj 900): isolated not needed
+12-24 16:41:54.494  5499  5586 I cr_CronetLibraryLoader: Cronet version: 113.0.5672.51, arch: x86_64
