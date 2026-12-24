@@ -1,0 +1,212 @@
+Current WebView Update Service state
+  Current WebView package (name, version): (com.google.android.webview, 145.0.7632.218)
+17
+##### A
+page http://localhost:8080/
+ua Mozilla/5.0 (Linux; Android 17; sdk_gphone64_x86_64 Build/CE2A.260420.051.A3; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.7632.218 Mobile Safari/537.36 AtlasAndroid/1.0.5
+ver {"v":"savdo-v59"} native true
+sheet true
+  tap Photo taken on Dec 24, 2026, 4:48:09 PM
+picked true
+GALLERY => 17.jpg
+   image/jpeg
+   251751
+   mod 1798130937920 now 1798130938041
+   img blob url -> OK 900x700
+   arrayBuffer -> 251751 first 255,216,255,224
+   buffer->blob->img -> OK 900x700
+   reader -> 335691
+   slice -> 100
+   fetch blob -> 200 251751
+   bitmap -> 900x700
+   img again -> OK 900x700
+##### B
+page http://localhost:8080/
+ua Mozilla/5.0 (Linux; Android 17; sdk_gphone64_x86_64 Build/CE2A.260420.051.A3; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.7632.218 Mobile Safari/537.36 AtlasAndroid/1.0.5
+ver {"v":"savdo-v59"} native true
+sheet true
+  tap Photo taken on Dec 24, 2026 4:48 PM
+picked true
+  tap Done
+GALLERY => 17.jpg
+   image/jpeg
+   251751
+   mod 1798130937920 now 1798130966095
+   img blob url -> OK 900x700
+   arrayBuffer -> 251751 first 255,216,255,224
+   buffer->blob->img -> OK 900x700
+   reader -> 335691
+   slice -> 100
+   fetch blob -> 200 251751
+   bitmap -> 900x700
+   img again -> OK 900x700
+##### C
+page http://localhost:8080/
+ua Mozilla/5.0 (Linux; Android 17; sdk_gphone64_x86_64 Build/CE2A.260420.051.A3; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.7632.218 Mobile Safari/537.36 AtlasAndroid/1.0.5
+ver {"v":"savdo-v59"} native true
+sheet true
+  tap Photo taken on Dec 24, 2026 4:48 PM
+picked true
+  tap Done
+GALLERY => pick-153289482344.jpg
+   image/jpeg
+   251751
+   mod 1798130988636 now 1798130988672
+   img blob url -> OK 900x700
+   arrayBuffer -> 251751 first 255,216,255,224
+   buffer->blob->img -> OK 900x700
+   reader -> 335691
+   slice -> 100
+   fetch blob -> 200 251751
+   bitmap -> 900x700
+   img again -> OK 900x700
+12-24 16:49:04.733  4620  4620 I cr_PolicyProvider: #notifySettingsAvailable() 0
+12-24 16:49:04.733  4620  4620 I cr_CombinedPProvider: #onSettingsAvailable() 0
+12-24 16:49:04.734  4620  4620 I cr_CombinedPProvider: #flushPolicies()
+12-24 16:49:04.772   640   673 I ActivityManager: Start proc 4667:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i1 for bound-service {tj.atlas.kassa/org.chromium.content.app.SandboxedProcessService0:0}
+12-24 16:49:04.802  4620  4620 W chromium: [WARNING:android_webview/browser/network_service/net_helpers.cc:137] HTTP Cache size is: 20971520
+12-24 16:49:04.862  4667  4667 I cr_WebViewApkApp: version=145.0.7632.218 (763221809) minSdkVersion=29 processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0 splits=<none>
+12-24 16:49:04.863   640  1912 D ConnectivityService: requestNetwork for uid/pid:10234/4620 activeRequest: null callbackRequest: 177 [NetworkRequest [ REQUEST id=178, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10234 RequestorUid: 10234 RequestorPkg: tj.atlas.kassa UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: fals
+12-24 16:49:04.883  4667  4667 I cr_ChildProcessService: Creating new ChildProcessService pid=4667
+12-24 16:49:04.914   640   956 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=178, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10234 RequestorUid: 10234 RequestorPkg: tj.atlas.kassa UnderlyingNetworks: Null] ]
+12-24 16:49:04.914   640   956 V WifiNetworkFactory: Accepted network request NetworkRequest [ REQUEST id=178, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10234 RequestorUid: 10234 RequestorPkg: tj.atlas.kassa UnderlyingNetworks: Null] ]
+12-24 16:49:04.934   640   956 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=178, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10234 RequestorUid: 10234 RequestorPkg: tj.atlas.kassa UnderlyingNetworks: Null] ]
+12-24 16:49:04.940   640   956 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=178, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10234 RequestorUid: 10234 RequestorPkg: tj.atlas.kassa UnderlyingNetworks: Null] ]
+12-24 16:49:04.940   640   956 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=178, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10234 RequestorUid: 10234 RequestorPkg: tj.atlas.kassa UnderlyingNetworks: Null] ]
+12-24 16:49:04.951  4620  4620 I AtlasPhoto: MODE B
+12-24 16:49:05.038  4667  4697 I cr_LibraryLoader: Successfully loaded native library
+12-24 16:49:05.038  4667  4697 I cr_CachingUmaRecorder: Flushed 2 samples from 2 histograms, 0 samples were dropped.
+12-24 16:49:05.084  4620  4682 W cr_media: BLUETOOTH_CONNECT permission is missing.
+12-24 16:49:05.086  4620  4682 W cr_media: getBluetoothAdapter() requires BLUETOOTH permission
+12-24 16:49:05.086  4620  4682 W cr_media: registerBluetoothIntentsIfNeeded: Requires BLUETOOTH permission
+12-24 16:49:05.171  4667  4697 W chromium: [WARNING:content/child/runtime_features.cc:564] Fenced frames cannot be enabled in this configuration. Use --enable-features=FencedFrames instead.
+12-24 16:49:05.171  4667  4697 W chromium: [WARNING:content/child/runtime_features.cc:589] Topics cannot be enabled in this configuration. Use --enable-features=BrowsingTopics in addition.
+12-24 16:49:05.171  4667  4697 W chromium: [WARNING:content/child/runtime_features.cc:610] SharedStorage cannot be enabled in this configuration. Use --enable-features=SharedStorageAPI in addition.
+12-24 16:49:05.447   640  1992 D WindowManager: setClientSurface Surface(name=VRI-tj.atlas.kassa/tj.atlas.kassa.MainActivity#165)/@0x2d3a276 for 76c7da1 tj.atlas.kassa/tj.atlas.kassa.MainActivity
+12-24 16:49:05.457   640  1912 D CoreBackPreview: Window{76c7da1 u0 tj.atlas.kassa/tj.atlas.kassa.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@dff7d13, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+12-24 16:49:05.866   640   663 I ActivityTaskManager: Displayed tj.atlas.kassa/.MainActivity for user 0: +2s343ms
+12-24 16:49:05.867   640  1912 D CoreBackPreview: Window{c1f1e13 u0 Splash Screen tj.atlas.kassa EXITING}: Setting back callback null
+12-24 16:49:06.089   640   771 I ImeTracker: tj.atlas.kassa:508bc0ce: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false userId 0 displayId 0
+12-24 16:49:06.094  4620  4620 I ImeTracker: tj.atlas.kassa:508bc0ce: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-24 16:49:06.117  1574  1574 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=tj.atlas.kassa, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=
+12-24 16:49:06.174   640  1930 W PackageConfigPersister: App-specific configuration not found for packageName: tj.atlas.kassa and userId: 0
+12-24 16:49:10.407  4620  4848 D ProfileInstaller: Installing profile for tj.atlas.kassa
+12-24 16:49:11.141  4620  4631 I tj.atlas.kassa: Compiler allocated 5239KB to compile void android.view.ViewRootImpl.performTraversals(long)
+12-24 16:49:13.892   503   503 I adbd    : adbd service requested 'shell,v2,raw:pidof tj.atlas.kassa'
+12-24 16:49:17.519  4620  4620 I AtlasPhoto: mode=0 intent=Intent { act=android.intent.action.GET_CONTENT cat=[android.intent.category.OPENABLE] typ=image/* (has extras) } multi=false cap=false
+12-24 16:49:17.534   640  1931 V ActivityTaskManager: TaskLaunchParamsModifier: phase=3 task=Task{1c51352 #10 type=standard A=10234:tj.atlas.kassa} activity=ActivityRecord{191383698 u0 com.google.android.documentsui/com.android.documentsui.picker.TrampolineActivity t-1} display-area-from-source=DefaultTaskDisplayArea@102754303 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=
+12-24 16:49:17.534   640  1931 I ActivityTaskManager: START u0 {act=android.intent.action.GET_CONTENT cat=[android.intent.category.OPENABLE] typ=image/* xflg=0x4 cmp=com.google.android.documentsui/com.android.documentsui.picker.TrampolineActivity (has extras)} with LAUNCH_MULTIPLE from uid 10234 (tj.atlas.kassa) (rr=108776448) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-24 16:49:17.534  1055  1108 V WindowManagerShell: Transition requested (#33): android.os.BinderProxy@bf1f0 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=10 effectiveUid=10234 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=tj.atlas.kassa/.MainActivity } baseActivity=ComponentInfo{tj.atlas.kassa/tj.atlas.kassa.MainActivity} topActivity=ComponentInf
+12-24 16:49:17.669   640  2005 V ActivityTaskManager: TaskLaunchParamsModifier: phase=3 task=Task{1c51352 #10 type=standard A=10234:tj.atlas.kassa} activity=ActivityRecord{197673163 u0 com.google.android.photopicker/com.android.photopicker.PhotopickerGetContentActivity t-1} display-area-from-source=DefaultTaskDisplayArea@102754303 display-id=0 task-display-area-windowing-mode=1 suggested-display-a
+12-24 16:49:17.706  4620  4633 I tj.atlas.kassa: Background concurrent mark compact GC freed 9092KB AllocSpace bytes, 11(400KB) LOS objects, 49% free, 2933KB/5866KB, paused 185us,9.269ms total 184.221ms
+12-24 16:49:18.096  2709  2709 D PhotopickerFeatureManager: Beginning feature initialization with config: PhotopickerConfiguration(runtimeEnv=ACTIVITY, action=android.intent.action.GET_CONTENT, callingPackage=tj.atlas.kassa, callingPackageUid=10234, callingPackageLabel=Атлас, callingPackageMediaCapabilities=null, accentColor=null, mimeTypes=[image/*], pickImagesInOrder=false, selectionLimit=1, sta
+12-24 16:49:18.403  1799  4934 W SQLiteLog: (28) double-quoted string literal: "tj.atlas.kassa"
+12-24 16:49:18.403  1799  4934 W SQLiteLog: (28) double-quoted string literal: "tj.atlas.kassa"
+12-24 16:49:19.169   640   663 V WindowManager: Sent Transition (#33) createdAt=12-24 16:49:17.524 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=10 effectiveUid=10234 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=tj.atlas.kassa/.MainActivity } baseActivity=ComponentInfo{tj.atlas.kassa/tj.atlas.kassa.MainActivity} topActivity=ComponentIn
+12-24 16:49:25.652  4620  4620 I AtlasPhoto: code=-1 data=content://media/picker_get_content/0/com.android.providers.media.photopicker/media/17 clip=null parse=1
+12-24 16:49:25.706  4620  4620 I AtlasPhoto: native read content://media/picker_get_content/0/com.android.providers.media.photopicker/media/17 -> 251751 type=image/jpeg
+12-24 16:49:25.708  4620  4620 I AtlasPhoto: cols duration=0, orientation=0, height=700, _display_name=17.jpg, datetaken=1798130889000, mime_type=image/jpeg, _data=/sdcard/.transforms/synthetic/picker_get_content/0/com.android.providers.media.photopicker/media/17.jpg, _size=251751, width=900
+12-24 16:49:25.708  4620  4620 I AtlasPhoto: give content://media/picker_get_content/0/com.android.providers.media.photopicker/media/17
+12-24 16:49:25.715   640   771 I ImeTracker: tj.atlas.kassa:dc8daeea: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false userId 0 displayId 0
+12-24 16:49:25.717  4620  4620 I ImeTracker: tj.atlas.kassa:dc8daeea: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-24 16:49:25.720  1574  1574 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=tj.atlas.kassa, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=
+12-24 16:49:25.753   640  1146 W PackageConfigPersister: App-specific configuration not found for packageName: tj.atlas.kassa and userId: 0
+12-24 16:49:27.581   503   503 I adbd    : adbd service requested 'shell,v2,raw:am force-stop tj.atlas.kassa'
+12-24 16:49:27.597   640   736 I ActivityManager: Force stopping tj.atlas.kassa appid=10234 user=0: from pid 5038
+12-24 16:49:27.599   640   736 I ActivityManager: Killing 4620:tj.atlas.kassa/u0a234 (adj 0): stop tj.atlas.kassa due to from pid 5038
+12-24 16:49:27.602   640   736 W ActivityTaskManager: Force removing ActivityRecord{108776448 u0 tj.atlas.kassa/.MainActivity t10 f}}: app died, no saved state
+12-24 16:49:27.602  4667  4667 I cr_ChildProcessService: Destroying ChildProcessService pid=4667
+12-24 16:49:27.603  1055  1108 V WindowManagerShell: Transition requested (#35): android.os.BinderProxy@913403d TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=10 effectiveUid=10234 displayId=0 isRunning=false baseIntent=Intent { flg=0x10000000 cmp=tj.atlas.kassa/.MainActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{tj.atlas.ka
+12-24 16:49:27.642   640  1913 I ImeTracker: tj.atlas.kassa:ebcad335: onRequestHide at ORIGIN_SERVER reason HIDE_REMOVE_CLIENT fromUser false userId 0 displayId 0
+12-24 16:49:27.642   640   729 I WindowManager: WIN DEATH: Window{76c7da1 u0 tj.atlas.kassa/tj.atlas.kassa.MainActivity}
+12-24 16:49:27.682   503   503 I adbd    : adbd service requested 'shell,v2,raw:am start -W -n tj.atlas.kassa/.MainActivity --es m C'
+12-24 16:49:27.683   640  1913 I ImeTracker: tj.atlas.kassa:ebcad335: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-24 16:49:27.689   640   962 D ConnectivityService: releasing NetworkRequest [ REQUEST id=178, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10234 RequestorUid: 10234 RequestorPkg: tj.atlas.kassa UnderlyingNetworks: Null] ] (release request)
+12-24 16:49:27.690   640   667 W ActivityTaskManager: Unable to send transaction to client proc tj.atlas.kassa: no app thread
+12-24 16:49:27.712   640  1109 V ActivityManager: Got obituary of 4620:tj.atlas.kassa
+12-24 16:49:27.716   640   992 I AppWidgetServiceImpl: Updating package stopped masked state for uid 10234 package tj.atlas.kassa isStopped true
+12-24 16:49:27.723  1195  1195 D CarrierSvcBindHelper: onHandleForceStop: [tj.atlas.kassa]
+12-24 16:49:27.756   640   663 V WindowManager: Sent Transition (#35) createdAt=12-24 16:49:27.602 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=10 effectiveUid=10234 displayId=0 isRunning=false baseIntent=Intent { flg=0x10000000 cmp=tj.atlas.kassa/.MainActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{tj.atlas.kas
+12-24 16:49:27.756   640   663 V WindowManager:         {WCT{RemoteToken{b1499c3 Task{1c51352 #10 type=standard A=10234:tj.atlas.kassa}}} m=CLOSE f=FLAG_CHANGED_INTERACTIVE leash=Surface(name=Task=10#149)/@0x1740227 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1 winMode=1 userId=0},
+12-24 16:49:27.796   640   729 V SplashScreenExceptionList: SplashScreen checking exception for package tj.atlas.kassa (target sdk:34) -> false
+12-24 16:49:27.797   640   729 I ActivityTaskManager: Add Task{1c51352 #10 type=standard A=10234:tj.atlas.kassa} to hidden list because adding Task{4db2aef #11 type=standard A=10234:tj.atlas.kassa}
+12-24 16:49:27.798   640   729 V ActivityTaskManager: TaskLaunchParamsModifier: phase=3 task=Task{4db2aef #11 type=standard A=10234:tj.atlas.kassa} activity=ActivityRecord{1047502 u0 tj.atlas.kassa/.MainActivity t-1} display-from-task=0 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@102754303 inherit-from-task=fullscreen non-freeform-task-display-area
+12-24 16:49:27.798   640   729 I ActivityTaskManager: START u0 {flg=0x10000000 xflg=0x5 cmp=tj.atlas.kassa/.MainActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (com.android.shell) (BAL_ALLOW_PERMISSION) result code=0
+12-24 16:49:27.853   640  1718 W WindowManager: Exception thrown during dispatchAppVisibility Window{76c7da1 u0 tj.atlas.kassa/tj.atlas.kassa.MainActivity EXITING}
+12-24 16:49:27.875   640   673 I ActivityManager: Start proc 5051:tj.atlas.kassa/u0a234 for next-top-activity {tj.atlas.kassa/tj.atlas.kassa.MainActivity}
+12-24 16:49:27.881  5051  5051 I Zygote  : Process 5051 created for tj.atlas.kassa
+12-24 16:49:27.881  5051  5051 I tj.atlas.kassa: Late-enabling -Xcheck:jni
+12-24 16:49:27.919  5051  5051 I tj.atlas.kassa: Using generational CollectorTypeCMC GC.
+12-24 16:49:27.920  5051  5051 W tj.atlas.kassa: Unexpected CPU variant for x86: x86_64.
+12-24 16:49:27.920  5051  5051 W tj.atlas.kassa: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, pantherlake, default
+12-24 16:49:27.970  1055  1108 V WindowManagerShell: Transition requested (#36): android.os.BinderProxy@714bed7 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=11 effectiveUid=10234 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=tj.atlas.kassa/.MainActivity } baseActivity=ComponentInfo{tj.atlas.kassa/tj.atlas.kassa.MainActivity} topActivity=ComponentI
+12-24 16:49:27.972   640  1718 E WindowOrganizerController: Attempting to externally change a non-organized container: Task{1c51352 #10 type=standard A=10234:tj.atlas.kassa}={handlePackageUpdate:false,} playercount=2 taskorg=android.window.ITaskOrganizer$Stub$Proxy@85670d2
+12-24 16:49:28.144   640   992 I AppWidgetServiceImpl: Updating package stopped masked state for uid 10234 package tj.atlas.kassa isStopped false
+12-24 16:49:28.196   640  1718 D CoreBackPreview: Window{8a9d65 u0 Splash Screen tj.atlas.kassa}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@eec9c48, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+12-24 16:49:28.214   640  1718 D WindowManager: setClientSurface Surface(name=VRI-Splash Screen tj.atlas.kassa#200)/@0xe7b8006 for 8a9d65 Splash Screen tj.atlas.kassa
+12-24 16:49:28.470   640   663 V WindowManager: Sent Transition (#36) createdAt=12-24 16:49:27.779 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=11 effectiveUid=10234 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=tj.atlas.kassa/.MainActivity } baseActivity=ComponentInfo{tj.atlas.kassa/tj.atlas.kassa.MainActivity} topActivity=ComponentIn
+12-24 16:49:28.470   640   663 V WindowManager:         {WCT{RemoteToken{8f6a9d5 Task{4db2aef #11 type=standard A=10234:tj.atlas.kassa}}} m=OPEN f=MOVE_TO_TOP|FLAG_CHANGED_INTERACTIVE leash=Surface(name=Task=11#194)/@0x4d6d519 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1 winMode=1 userId=0},
+12-24 16:49:28.680  5051  5051 D nativeloader: Configuring clns-9 for other apk /data/app/~~rN4d4vMDLriJvJLL4e1wlA==/tj.atlas.kassa-D688_B7vKWzKeptpVHfyRQ==/base.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~rN4d4vMDLriJvJLL4e1wlA==/tj.atlas.kassa-D688_B7vKWzKeptpVHfyRQ==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/tj.atlas.kassa
+12-24 16:49:28.685  5051  5051 V GraphicsEnvironment: tj.atlas.kassa is not listed in per-application setting
+12-24 16:49:28.744  5051  5051 I cr_WVCFactoryProvider: version=145.0.7632.218 (763221809) minSdkVersion=29 multiprocess=true packageId=2 splits=<none>
+12-24 16:49:28.757  5051  5079 E chromium: [1224/164928.757552:ERROR:android_webview/browser/variations/variations_seed_loader.cc:39] Seed missing signature.
+12-24 16:49:28.757  5051  5079 I cr_VariationsUtils: Failed reading seed file "/data/user/0/tj.atlas.kassa/app_webview/variations_seed_new"
+12-24 16:49:28.757  5051  5079 I chromium: [1224/164928.757738:INFO:android_webview/browser/variations/variations_seed_loader.cc:67] Failed to open file for reading.: No such file or directory (2)
+12-24 16:49:28.757  5051  5079 I cr_VariationsUtils: Failed reading seed file "/data/user/0/tj.atlas.kassa/app_webview/variations_seed"
+12-24 16:49:28.763  5051  5051 I cr_LibraryLoader: Successfully loaded native library
+12-24 16:49:28.763  5051  5051 I cr_CachingUmaRecorder: Flushed 18 samples from 18 histograms, 0 samples were dropped.
+12-24 16:49:28.764  5051  5051 I cr_ChildProcLH: ScopedServiceBindingBatch.tryActivate: false
+12-24 16:49:28.765  5051  5051 I cr_CombinedPProvider: #registerProvider() provider:WV.qk@67d018b isPolicyCacheEnabled:false policyProvidersSize:0
+12-24 16:49:28.766  5051  5051 I cr_PolicyProvider: #setManagerAndSource() 0
+12-24 16:49:28.769  5051  5051 I cr_DisplayManager: Is Display Topology available: false
+12-24 16:49:28.786  5051  5051 I cr_CombinedPProvider: #linkNativeInternal() 1
+12-24 16:49:28.787  5051  5051 I cr_AppResProvider: #getApplicationRestrictionsFromUserManager() Bundle[EMPTY_PARCEL]
+12-24 16:49:28.787  5051  5051 I cr_PolicyProvider: #notifySettingsAvailable() 0
+12-24 16:49:28.787  5051  5051 I cr_CombinedPProvider: #onSettingsAvailable() 0
+12-24 16:49:28.787  5051  5051 I cr_CombinedPProvider: #flushPolicies()
+12-24 16:49:28.819  5051  5051 W chromium: [WARNING:android_webview/browser/network_service/net_helpers.cc:137] HTTP Cache size is: 20971520
+12-24 16:49:28.840   640   673 I ActivityManager: Start proc 5082:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i2 for bound-service {tj.atlas.kassa/org.chromium.content.app.SandboxedProcessService0:0}
+12-24 16:49:28.855   640  1148 D ConnectivityService: requestNetwork for uid/pid:10234/5051 activeRequest: null callbackRequest: 191 [NetworkRequest [ REQUEST id=192, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10234 RequestorUid: 10234 RequestorPkg: tj.atlas.kassa UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: fals
+12-24 16:49:28.868   640   956 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=192, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10234 RequestorUid: 10234 RequestorPkg: tj.atlas.kassa UnderlyingNetworks: Null] ]
+12-24 16:49:28.868   640   956 V WifiNetworkFactory: Accepted network request NetworkRequest [ REQUEST id=192, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10234 RequestorUid: 10234 RequestorPkg: tj.atlas.kassa UnderlyingNetworks: Null] ]
+12-24 16:49:28.883   640   956 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=192, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10234 RequestorUid: 10234 RequestorPkg: tj.atlas.kassa UnderlyingNetworks: Null] ]
+12-24 16:49:28.883   640   956 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=192, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10234 RequestorUid: 10234 RequestorPkg: tj.atlas.kassa UnderlyingNetworks: Null] ]
+12-24 16:49:28.883   640   956 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=192, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10234 RequestorUid: 10234 RequestorPkg: tj.atlas.kassa UnderlyingNetworks: Null] ]
+12-24 16:49:28.891  5051  5051 I AtlasPhoto: MODE C
+12-24 16:49:28.894  5082  5082 I cr_WebViewApkApp: version=145.0.7632.218 (763221809) minSdkVersion=29 processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0 splits=<none>
+12-24 16:49:28.909  5082  5082 I cr_ChildProcessService: Creating new ChildProcessService pid=5082
+12-24 16:49:28.916  5051  5097 W cr_media: BLUETOOTH_CONNECT permission is missing.
+12-24 16:49:28.918  5051  5097 W cr_media: getBluetoothAdapter() requires BLUETOOTH permission
+12-24 16:49:28.918  5051  5097 W cr_media: registerBluetoothIntentsIfNeeded: Requires BLUETOOTH permission
+12-24 16:49:28.928  5082  5117 I cr_LibraryLoader: Successfully loaded native library
+12-24 16:49:28.928  5082  5117 I cr_CachingUmaRecorder: Flushed 2 samples from 2 histograms, 0 samples were dropped.
+12-24 16:49:28.980   640  1148 D CoreBackPreview: Window{427a075 u0 tj.atlas.kassa/tj.atlas.kassa.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@b00692d, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+12-24 16:49:28.987   640  1148 D WindowManager: setClientSurface Surface(name=VRI-tj.atlas.kassa/tj.atlas.kassa.MainActivity#208)/@0x506ae62 for 427a075 tj.atlas.kassa/tj.atlas.kassa.MainActivity
+12-24 16:49:28.996  5082  5117 W chromium: [WARNING:content/child/runtime_features.cc:564] Fenced frames cannot be enabled in this configuration. Use --enable-features=FencedFrames instead.
+12-24 16:49:29.001  5082  5117 W chromium: [WARNING:content/child/runtime_features.cc:589] Topics cannot be enabled in this configuration. Use --enable-features=BrowsingTopics in addition.
+12-24 16:49:29.001  5082  5117 W chromium: [WARNING:content/child/runtime_features.cc:610] SharedStorage cannot be enabled in this configuration. Use --enable-features=SharedStorageAPI in addition.
+12-24 16:49:29.300   640   663 I ActivityTaskManager: Displayed tj.atlas.kassa/.MainActivity for user 0: +1s535ms
+12-24 16:49:29.474   640   771 I ImeTracker: tj.atlas.kassa:7025df03: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false userId 0 displayId 0
+12-24 16:49:29.494  5051  5051 I ImeTracker: tj.atlas.kassa:7025df03: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-24 16:49:29.507  1574  1574 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=tj.atlas.kassa, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=
+12-24 16:49:29.522   640  1146 W PackageConfigPersister: App-specific configuration not found for packageName: tj.atlas.kassa and userId: 0
+12-24 16:49:30.109  5051  5057 I tj.atlas.kassa: Compiler allocated 5239KB to compile void android.view.ViewRootImpl.performTraversals(long)
+12-24 16:49:34.049  5051  5163 D ProfileInstaller: Installing profile for tj.atlas.kassa
+12-24 16:49:37.342   503   503 I adbd    : adbd service requested 'shell,v2,raw:pidof tj.atlas.kassa'
+12-24 16:49:40.215  5051  5051 I AtlasPhoto: mode=0 intent=Intent { act=android.intent.action.GET_CONTENT cat=[android.intent.category.OPENABLE] typ=image/* (has extras) } multi=false cap=false
+12-24 16:49:40.223  1055  1108 V WindowManagerShell: Transition requested (#37): android.os.BinderProxy@d6482fe TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=11 effectiveUid=10234 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=tj.atlas.kassa/.MainActivity } baseActivity=ComponentInfo{tj.atlas.kassa/tj.atlas.kassa.MainActivity} topActivity=ComponentI
+12-24 16:49:40.224   640  1327 V ActivityTaskManager: TaskLaunchParamsModifier: phase=3 task=Task{4db2aef #11 type=standard A=10234:tj.atlas.kassa} activity=ActivityRecord{129480908 u0 com.google.android.documentsui/com.android.documentsui.picker.TrampolineActivity t-1} display-area-from-source=DefaultTaskDisplayArea@102754303 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=
+12-24 16:49:40.224   640  1327 I ActivityTaskManager: START u0 {act=android.intent.action.GET_CONTENT cat=[android.intent.category.OPENABLE] typ=image/* xflg=0x4 cmp=com.google.android.documentsui/com.android.documentsui.picker.TrampolineActivity (has extras)} with LAUNCH_MULTIPLE from uid 10234 (tj.atlas.kassa) (rr=1047502) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-24 16:49:40.337   640   658 V ActivityTaskManager: TaskLaunchParamsModifier: phase=3 task=Task{4db2aef #11 type=standard A=10234:tj.atlas.kassa} activity=ActivityRecord{176283525 u0 com.google.android.photopicker/com.android.photopicker.PhotopickerGetContentActivity t-1} display-area-from-source=DefaultTaskDisplayArea@102754303 display-id=0 task-display-area-windowing-mode=1 suggested-display-a
+12-24 16:49:40.453  2709  2709 D PhotopickerFeatureManager: Beginning feature initialization with config: PhotopickerConfiguration(runtimeEnv=ACTIVITY, action=android.intent.action.GET_CONTENT, callingPackage=tj.atlas.kassa, callingPackageUid=10234, callingPackageLabel=Атлас, callingPackageMediaCapabilities=null, accentColor=null, mimeTypes=[image/*], pickImagesInOrder=false, selectionLimit=1, sta
+12-24 16:49:41.348   640   663 V WindowManager: Sent Transition (#37) createdAt=12-24 16:49:40.221 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=11 effectiveUid=10234 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=tj.atlas.kassa/.MainActivity } baseActivity=ComponentInfo{tj.atlas.kassa/tj.atlas.kassa.MainActivity} topActivity=ComponentIn
+12-24 16:49:41.348   640   663 V WindowManager:         {m=OPEN f=TRANSLUCENT|FILLS_TASK p=WCT{RemoteToken{8f6a9d5 Task{4db2aef #11 type=standard A=10234:tj.atlas.kassa}}} leash=Surface(name=ActivityRecord{176283525 u0 com.google.android.photopicker/com.android.photopicker.PhotopickerGetContentActivity t11}#215)/@0xdecdbc1 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=-1-
+12-24 16:49:41.348   640   663 V WindowManager:         {WCT{RemoteToken{8f6a9d5 Task{4db2aef #11 type=standard A=10234:tj.atlas.kassa}}} m=CHANGE f=NONE leash=Surface(name=Task=11#194)/@0x4d6d519 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1 winMode=1 userId=0}
+12-24 16:49:48.379  5051  5051 I AtlasPhoto: code=-1 data=content://media/picker_get_content/0/com.android.providers.media.photopicker/media/17 clip=null parse=1
+12-24 16:49:48.626  5051  5051 I AtlasPhoto: native read content://media/picker_get_content/0/com.android.providers.media.photopicker/media/17 -> 251751 type=image/jpeg
+12-24 16:49:48.626  5051  5051 I AtlasPhoto: cols duration=0, orientation=0, height=700, _display_name=17.jpg, datetaken=1798130889000, mime_type=image/jpeg, _data=/sdcard/.transforms/synthetic/picker_get_content/0/com.android.providers.media.photopicker/media/17.jpg, _size=251751, width=900
+12-24 16:49:48.639  5051  5051 I AtlasPhoto: give file:///data/user/0/tj.atlas.kassa/cache/pick-153289482344.jpg
+12-24 16:49:48.678   640   771 I ImeTracker: tj.atlas.kassa:4880fea: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false userId 0 displayId 0
+12-24 16:49:48.746  1574  1574 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=tj.atlas.kassa, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=
+12-24 16:49:48.762   640  1109 W PackageConfigPersister: App-specific configuration not found for packageName: tj.atlas.kassa and userId: 0
+12-24 16:49:48.857  5051  5051 I ImeTracker: tj.atlas.kassa:4880fea: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
