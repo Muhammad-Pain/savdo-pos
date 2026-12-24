@@ -2,3 +2,4 @@ build/
 .gradle/
 *.idsig
 out/
+signed/
