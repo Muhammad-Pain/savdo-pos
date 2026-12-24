@@ -32,7 +32,7 @@ jobs:
           ls -la out signed 2>/dev/null || true
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
-      - name: Phone, Android 14 (signed APKs, live site)
+      - name: Phone, Android 14, animations off
         if: hashFiles('signed/*.apk') != ''
         continue-on-error: true
         uses: reactivecircus/android-emulator-runner@v2
@@ -44,6 +44,18 @@ jobs:
           disable-animations: true
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
           script: bash test/run.sh out/phone34
+      - name: Phone, Android 11 (old Chrome), animations on
+        if: hashFiles('signed/*.apk') != ''
+        continue-on-error: true
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 30
+          target: google_apis
+          arch: x86_64
+          profile: pixel_4
+          disable-animations: false
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          script: bash test/run.sh out/phone30
       - name: Hand over (branch android-apps-build, signed by the maintainer)
         if: always()
         run: |

@@ -2,4 +2,5 @@
 <resources>
     <string name="app_name">Атлас Админ</string>
     <color name="bar">#5E1626</color>
+    <string name="home" translatable="false">https://atlas-kassa.vercel.app/admin.html?src=app</string>
 </resources>

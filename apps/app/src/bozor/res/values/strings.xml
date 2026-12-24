@@ -2,4 +2,5 @@
 <resources>
     <string name="app_name">Атлас Бозор</string>
     <color name="bar">#0B5D4C</color>
+    <string name="home" translatable="false">https://atlas-kassa.vercel.app/market.html?src=app</string>
 </resources>
