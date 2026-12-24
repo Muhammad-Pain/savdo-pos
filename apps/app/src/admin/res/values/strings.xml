@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Атлас Админ</string>
+    <color name="bar">#5E1626</color>
+</resources>
