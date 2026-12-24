@@ -30,8 +30,8 @@ import org.json.JSONObject
  */
 class MainActivity : Activity() {
     companion object {
-        const val HOME = "https://atlas-kassa.vercel.app/"
-        val HOSTS = setOf("atlas-kassa.vercel.app", "savdo-pos-eight.vercel.app", "savdo-pos-darvesh1.vercel.app")
+        const val HOME = "http://localhost:8080/"
+        val HOSTS = setOf("localhost", "atlas-kassa.vercel.app", "savdo-pos-eight.vercel.app", "savdo-pos-darvesh1.vercel.app")
         private const val REQ_FILE = 7001
         const val REQ_SPEECH = 7002
     }
@@ -65,7 +65,7 @@ class MainActivity : Activity() {
 
     private fun startUrl(i: Intent?): String {
         val u = i?.data
-        return if (u != null && u.scheme == "https" && u.host in HOSTS) u.toString() else HOME
+        return if (u != null && u.host in HOSTS) u.toString() else HOME
     }
 
     @SuppressLint("SetJavaScriptEnabled", "AddJavascriptInterface")
