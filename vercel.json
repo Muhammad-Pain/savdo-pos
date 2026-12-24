@@ -103,6 +103,40 @@
       ]
     },
     {
+      "source": "/atlas-admin.apk",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/vnd.android.package-archive"
+        },
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"atlas-admin.apk\""
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/atlas-bozor.apk",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/vnd.android.package-archive"
+        },
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"atlas-bozor.apk\""
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, must-revalidate"
+        }
+      ]
+    },
+    {
       "source": "/atlas-tv.apk",
       "headers": [
         {
@@ -131,9 +165,56 @@
           "value": "attachment; filename=\"atlas-tv.apk\""
         }
       ]
+    },
+    {
+      "source": "/.well-known/assetlinks.json",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300"
+        }
+      ]
+    },
+    {
+      "source": "/admin.apk",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/vnd.android.package-archive"
+        },
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"atlas-admin.apk\""
+        }
+      ]
+    },
+    {
+      "source": "/bozor.apk",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/vnd.android.package-archive"
+        },
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"atlas-bozor.apk\""
+        }
+      ]
     }
   ],
   "rewrites": [
+    {
+      "source": "/bozor.apk",
+      "destination": "/atlas-bozor.apk"
+    },
+    {
+      "source": "/admin.apk",
+      "destination": "/atlas-admin.apk"
+    },
     {
       "source": "/scan",
       "destination": "/scan.html"
