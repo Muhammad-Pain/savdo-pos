@@ -10,7 +10,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: '22' }
       - run: mkdir -p out; bash t.sh > out/log.txt 2>&1 || true
-      - run: npm i playwright >/dev/null 2>&1 && npx playwright install --with-deps chromium >/dev/null 2>&1; timeout 240 node b.mjs >> out/log.txt 2>&1 || true
+      - run: npm i playwright >/dev/null 2>&1 && npx playwright install --with-deps chromium >/dev/null 2>&1; timeout 300 node b.mjs >> out/log.txt 2>&1 || true
       - run: |
           cd out && git init -q && git checkout -q -b o && git config user.name "github-actions" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add . && git commit -q -m "cn test" && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" o:cn-test-out
